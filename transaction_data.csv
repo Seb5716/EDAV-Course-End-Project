@@ -1,0 +1,3001 @@
+user_id,transaction_type,amount,day,time_slot
+U1005,Bill Payment,4876,Friday,Morning
+U1037,Bill Payment,2715,Sunday,Morning
+U1193,Deposit,437,Tuesday,Afternoon
+U1171,Deposit,4034,Sunday,Afternoon
+U1101,Bill Payment,425,Wednesday,Night
+U1138,Withdrawal,893,Friday,Afternoon
+U1133,Transfer,5682,Saturday,Night
+U1055,Withdrawal,9429,Saturday,Evening
+U1149,Deposit,633,Friday,Night
+U1018,Shopping,9244,Saturday,Evening
+U1011,Withdrawal,2833,Monday,Night
+U1125,Deposit,1597,Monday,Afternoon
+U1040,Transfer,3373,Wednesday,Afternoon
+U1105,Transfer,5989,Tuesday,Night
+U1163,Deposit,1219,Wednesday,Afternoon
+U1023,Deposit,1672,Thursday,Morning
+U1099,Withdrawal,-249,Friday,Evening
+U1147,Bill Payment,9498,Saturday,Evening
+U1091,Bill Payment,4859,Sunday,Evening
+U1051,Withdrawal,9716,Tuesday,Evening
+U1036,Withdrawal,2205,Monday,Afternoon
+U1077,Bill Payment,5151,Friday,
+U1167,Deposit,6212,Friday,Afternoon
+U1055,Deposit,3146,Tuesday,Afternoon
+U1182,Transfer,7012,Monday,Afternoon
+U1147,Transfer,507,Thursday,Morning
+U1102,Shopping,4187,Tuesday,Afternoon
+U1071,Bill Payment,6311,Wednesday,Night
+U1068,Transfer,5715,Tuesday,Afternoon
+U1189,Transfer,2611,Wednesday,Evening
+U1114,Shopping,9206,Monday,Evening
+U1149,Withdrawal,6555,Saturday,Afternoon
+U1146,Transfer,9273,Tuesday,Evening
+U1098,Bill Payment,7173,Friday,Evening
+U1103,Shopping,4574,Tuesday,Morning
+U1139,Deposit,5766,Saturday,Evening
+U1125,Deposit,2123,Friday,Morning
+U1097,Deposit,5082,Sunday,Night
+U1121,Shopping,8933,Sunday,Afternoon
+U1093,Shopping,7367,Saturday,Afternoon
+U1093,Bill Payment,147,Thursday,Evening
+U1183,Shopping,9350,Wednesday,Morning
+U1183,Withdrawal,1159,Saturday,Night
+U1033,Shopping,4203,Wednesday,
+U1155,Bill Payment,181,Tuesday,Evening
+U1044,Bill Payment,1849,Tuesday,
+U1002,Bill Payment,-226,Friday,Morning
+U1125,Bill Payment,-107,Saturday,Evening
+U1110,Withdrawal,8254,Thursday,Evening
+U1003,Deposit,-460,Monday,Night
+U1137,Withdrawal,8589,Friday,Afternoon
+U1050,Withdrawal,36,Wednesday,Morning
+U1035,Withdrawal,2087,Saturday,Morning
+U1085,Withdrawal,2168,Friday,Afternoon
+U1012,Bill Payment,-286,Thursday,Afternoon
+U1152,Withdrawal,1982,Thursday,Night
+U1179,Bill Payment,-222,Friday,Morning
+U1083,Bill Payment,5209,Monday,Afternoon
+U1020,Deposit,8226,Friday,Afternoon
+U1055,Bill Payment,6260,Thursday,Afternoon
+U1105,Shopping,2949,Friday,Afternoon
+U1089,Transfer,4153,Tuesday,
+U1077,Transfer,9360,Thursday,Morning
+U1090,Withdrawal,5051,Friday,
+U1135,Bill Payment,-261,Wednesday,Night
+U1177,Shopping,6723,Tuesday,Evening
+U1057,Shopping,1061,Friday,Morning
+U1162,Shopping,3735,Sunday,Evening
+U1112,Bill Payment,9852,Saturday,Morning
+U1011,Shopping,8952,Saturday,Morning
+U1173,Withdrawal,8480,Thursday,Morning
+U1088,Transfer,9657,Monday,Evening
+U1058,Bill Payment,7243,Saturday,Afternoon
+U1117,Bill Payment,1384,Sunday,Evening
+U1142,Withdrawal,5750,Wednesday,Afternoon
+U1121,Withdrawal,2575,Tuesday,
+U1063,Withdrawal,4639,Sunday,Afternoon
+U1127,Deposit,8481,Saturday,Morning
+U1144,Bill Payment,1080,Monday,Afternoon
+U1192,Transfer,5904,Friday,
+U1186,Shopping,820,Tuesday,Morning
+U1197,Deposit,4088,Tuesday,Morning
+U1124,Bill Payment,1024,Thursday,Evening
+U1171,Bill Payment,9072,Sunday,Evening
+U1161,Deposit,1898,Monday,Morning
+U1129,Transfer,3718,Thursday,Night
+U1139,Withdrawal,486,Wednesday,Morning
+U1054,Withdrawal,5388,Friday,Morning
+U1187,Shopping,5453,Wednesday,Evening
+U1045,Withdrawal,4271,Monday,Afternoon
+U1190,Transfer,484,Thursday,Morning
+U1057,Transfer,3585,Thursday,Morning
+U1161,Bill Payment,1023,Monday,Afternoon
+U1064,Transfer,7867,Wednesday,
+U1062,Shopping,8218,Sunday,Night
+U1114,Withdrawal,6013,Monday,Morning
+U1183,Bill Payment,4790,Thursday,Evening
+U1064,Bill Payment,6483,Friday,Evening
+U1148,Bill Payment,2338,Friday,Evening
+U1020,Transfer,8291,Saturday,Evening
+U1023,Withdrawal,4445,Saturday,Evening
+U1061,Withdrawal,7052,Tuesday,
+U1163,Shopping,1321,Friday,Afternoon
+U1008,Deposit,349,Friday,Afternoon
+U1028,Withdrawal,2695,Friday,
+U1009,Transfer,5992,Friday,Afternoon
+U1027,Withdrawal,6795,Sunday,Evening
+U1018,Shopping,3443,Sunday,Evening
+U1066,Transfer,4823,Friday,Afternoon
+U1137,Bill Payment,848,Saturday,Morning
+U1034,Bill Payment,7453,Thursday,Afternoon
+U1148,Transfer,7592,Saturday,Evening
+U1182,Transfer,9230,Thursday,Evening
+U1122,Deposit,9716,Wednesday,Morning
+U1196,Shopping,1041,Saturday,Evening
+U1197,Deposit,267,Tuesday,Afternoon
+U1171,Transfer,1787,Wednesday,Afternoon
+U1084,Deposit,-328,Wednesday,Evening
+U1177,Shopping,6487,Saturday,
+U1174,Bill Payment,3989,Sunday,Night
+U1066,Transfer,684,Sunday,Morning
+U1052,Withdrawal,3201,Thursday,
+U1055,Bill Payment,940,Sunday,Evening
+U1170,Shopping,1773,Sunday,Evening
+U1174,Deposit,1781,Friday,Evening
+U1027,Bill Payment,7838,Friday,Evening
+U1138,Shopping,7840,Sunday,Evening
+U1099,Deposit,7292,Saturday,Night
+U1084,Deposit,4761,Monday,
+U1185,Withdrawal,6710,Friday,Night
+U1054,Deposit,800,Saturday,Night
+U1097,Transfer,6722,Wednesday,Evening
+U1001,Withdrawal,2073,Thursday,Afternoon
+U1013,Transfer,1466,Wednesday,Afternoon
+U1200,Withdrawal,568,Thursday,Night
+U1149,Bill Payment,6056,Thursday,Evening
+U1065,Bill Payment,9262,Sunday,Morning
+U1062,Bill Payment,-266,Thursday,Morning
+U1122,Shopping,5202,Friday,Afternoon
+U1185,Deposit,4010,Tuesday,Afternoon
+U1170,Deposit,9830,Wednesday,Evening
+U1108,Deposit,7019,Sunday,
+U1090,Shopping,8660,Saturday,Night
+U1186,Transfer,8253,Friday,
+U1112,Bill Payment,9419,Tuesday,Evening
+U1073,Shopping,-195,Tuesday,Afternoon
+U1093,Transfer,8044,Thursday,
+U1157,Withdrawal,2059,Saturday,Afternoon
+U1194,Withdrawal,6726,Saturday,Evening
+U1124,Deposit,9385,Friday,Afternoon
+U1146,Transfer,9602,Saturday,Morning
+U1056,Deposit,353,Saturday,Afternoon
+U1156,Deposit,9756,Sunday,Morning
+U1114,Bill Payment,2917,Wednesday,Evening
+U1108,Transfer,3445,Saturday,Evening
+U1198,Bill Payment,8765,Friday,Morning
+U1098,Transfer,9976,Saturday,Evening
+U1109,Deposit,-391,Wednesday,Night
+U1197,Deposit,-418,Friday,Evening
+U1169,Transfer,7669,Friday,Night
+U1119,Deposit,951,Tuesday,Evening
+U1143,Shopping,1664,Sunday,Morning
+U1134,Bill Payment,4052,Wednesday,Morning
+U1057,Deposit,7025,Thursday,Afternoon
+U1180,Shopping,9396,Thursday,Afternoon
+U1081,Transfer,9388,Tuesday,Morning
+U1012,Bill Payment,8202,Monday,Night
+U1068,Transfer,6353,Monday,Morning
+U1026,Transfer,7882,Monday,
+U1110,Deposit,6111,Thursday,Evening
+U1088,Shopping,7467,Saturday,
+U1024,Deposit,9415,Tuesday,Afternoon
+U1065,Deposit,8222,Wednesday,Morning
+U1082,Deposit,5318,Saturday,Evening
+U1129,Deposit,5759,Saturday,Evening
+U1166,Withdrawal,2459,Tuesday,Evening
+U1177,Bill Payment,8978,Wednesday,Morning
+U1045,Deposit,2012,Monday,Afternoon
+U1049,Withdrawal,1659,Wednesday,
+U1136,Withdrawal,4981,Thursday,Afternoon
+U1012,Bill Payment,8681,Tuesday,Afternoon
+U1189,Deposit,4342,Friday,Evening
+U1167,Bill Payment,7091,Thursday,Night
+U1109,Withdrawal,5859,Sunday,Afternoon
+U1071,Deposit,4941,Thursday,Night
+U1177,Withdrawal,4769,Thursday,Morning
+U1075,Shopping,4638,Thursday,Night
+U1037,Deposit,6783,Wednesday,Evening
+U1194,Withdrawal,3159,Saturday,Evening
+U1198,Shopping,5228,Monday,Evening
+U1142,Transfer,4792,Friday,Afternoon
+U1094,Transfer,2868,Thursday,Evening
+U1125,Withdrawal,2678,Wednesday,
+U1173,Withdrawal,1421,Sunday,Morning
+U1093,Transfer,7206,Monday,Afternoon
+U1035,Transfer,4955,Thursday,Morning
+U1067,Deposit,8701,Sunday,
+U1199,Transfer,9008,Monday,Morning
+U1022,Withdrawal,3232,Monday,Evening
+U1075,Bill Payment,1302,Thursday,Evening
+U1063,Bill Payment,5768,Friday,Morning
+U1079,Bill Payment,7763,Thursday,Afternoon
+U1156,Shopping,7909,Saturday,Afternoon
+U1148,Shopping,8289,Wednesday,Night
+U1032,Transfer,4497,Wednesday,Night
+U1022,Transfer,1086,Thursday,Morning
+U1180,Transfer,1661,Thursday,Night
+U1130,Withdrawal,8178,Saturday,Morning
+U1054,Withdrawal,3843,Thursday,Night
+U1032,Shopping,6005,Tuesday,Morning
+U1173,Deposit,3619,Tuesday,Evening
+U1087,Bill Payment,3709,Thursday,
+U1067,Bill Payment,934,Friday,Morning
+U1041,Deposit,4280,Thursday,
+U1152,Bill Payment,3123,Sunday,Afternoon
+U1177,Deposit,5233,Monday,Night
+U1020,Bill Payment,1813,Wednesday,Night
+U1092,Deposit,7328,Tuesday,Night
+U1196,Transfer,40,Sunday,Morning
+U1068,Transfer,7758,Wednesday,Evening
+U1023,Withdrawal,6807,Sunday,
+U1086,Shopping,8222,Tuesday,Morning
+U1002,Shopping,820,Saturday,Morning
+U1171,Transfer,8703,Tuesday,Afternoon
+U1088,Withdrawal,420,Saturday,Evening
+U1070,Shopping,5073,Thursday,Afternoon
+U1097,Bill Payment,5956,Monday,
+U1186,Withdrawal,5291,Sunday,Evening
+U1150,Withdrawal,6890,Saturday,Evening
+U1183,Transfer,9962,Saturday,Afternoon
+U1140,Deposit,3926,Friday,Night
+U1116,Bill Payment,6460,Friday,Night
+U1045,Transfer,4128,Wednesday,
+U1055,Shopping,1286,Thursday,Night
+U1145,Transfer,2300,Saturday,Afternoon
+U1043,Deposit,7212,Thursday,Afternoon
+U1011,Deposit,5670,Sunday,Afternoon
+U1033,Transfer,2042,Tuesday,Evening
+U1014,Withdrawal,6908,Wednesday,Afternoon
+U1037,Deposit,4618,Friday,Afternoon
+U1102,Shopping,4531,Tuesday,
+U1152,Transfer,429,Monday,Afternoon
+U1188,Bill Payment,1691,Saturday,Afternoon
+U1048,Bill Payment,1661,Monday,Evening
+U1030,Shopping,6260,Friday,Evening
+U1051,Bill Payment,6795,Thursday,Evening
+U1143,Shopping,2095,Tuesday,Morning
+U1137,Deposit,1644,Thursday,Evening
+U1036,Bill Payment,3563,Saturday,Morning
+U1160,Deposit,7893,Thursday,Evening
+U1047,Transfer,4616,Wednesday,Morning
+U1148,Transfer,511,Sunday,Afternoon
+U1137,Withdrawal,6423,Monday,
+U1008,Deposit,1088,Saturday,Night
+U1055,Transfer,1824,Sunday,Morning
+U1172,Shopping,6293,Sunday,Morning
+U1172,Bill Payment,9925,Tuesday,Evening
+U1095,Shopping,-439,Sunday,Morning
+U1073,Transfer,8766,Monday,Night
+U1165,Transfer,7581,Tuesday,Evening
+U1132,Withdrawal,700,Saturday,Evening
+U1125,Shopping,-331,Sunday,Morning
+U1126,Bill Payment,7968,Tuesday,Morning
+U1120,Bill Payment,3824,Saturday,Morning
+U1031,Deposit,470,Wednesday,Night
+U1153,Shopping,9434,Sunday,Night
+U1187,Bill Payment,3334,Friday,Evening
+U1053,Transfer,574,Saturday,Night
+U1028,Withdrawal,768,Sunday,Evening
+U1186,Bill Payment,353,Sunday,Night
+U1090,Bill Payment,2157,Wednesday,Morning
+U1077,Transfer,6142,Wednesday,Morning
+U1048,Shopping,6796,Sunday,Afternoon
+U1021,Shopping,4330,Tuesday,Evening
+U1093,Shopping,7244,Sunday,Evening
+U1017,Shopping,6956,Sunday,Morning
+U1129,Bill Payment,2092,Tuesday,Afternoon
+U1038,Transfer,2296,Saturday,Morning
+U1134,Bill Payment,3952,Sunday,Night
+U1184,Shopping,4360,Thursday,Morning
+U1043,Transfer,1133,Tuesday,Night
+U1129,Transfer,8429,Wednesday,Afternoon
+U1010,Shopping,2701,Sunday,Afternoon
+U1101,Shopping,4177,Sunday,Evening
+U1023,Shopping,9026,Monday,Evening
+U1168,Withdrawal,3162,Tuesday,Afternoon
+U1151,Bill Payment,8655,Saturday,Evening
+U1139,Bill Payment,348,Friday,Afternoon
+U1073,Transfer,3195,Thursday,Evening
+U1013,Bill Payment,4900,Saturday,Evening
+U1064,Shopping,4786,Thursday,Afternoon
+U1094,Deposit,4469,Tuesday,Afternoon
+U1100,Bill Payment,3080,Thursday,Night
+U1095,Bill Payment,7426,Sunday,Evening
+U1185,Deposit,3943,Monday,Morning
+U1073,Deposit,3790,Monday,Evening
+U1165,Bill Payment,8441,Saturday,Morning
+U1085,Shopping,463,Sunday,Morning
+U1182,Withdrawal,4308,Thursday,Morning
+U1178,Shopping,1150,Sunday,Evening
+U1181,Withdrawal,7731,Wednesday,Night
+U1164,Deposit,5674,Tuesday,Evening
+U1100,Deposit,3525,Thursday,Afternoon
+U1189,Withdrawal,2897,Friday,Morning
+U1043,Bill Payment,3257,Friday,Morning
+U1156,Deposit,7478,Saturday,Morning
+U1185,Shopping,5565,Sunday,Night
+U1126,Withdrawal,9268,Tuesday,Night
+U1119,Deposit,6994,Saturday,Afternoon
+U1021,Bill Payment,1295,Sunday,Evening
+U1010,Bill Payment,1914,Thursday,Afternoon
+U1181,Withdrawal,4364,Wednesday,Evening
+U1024,Withdrawal,2815,Monday,Morning
+U1045,Shopping,8199,Monday,Morning
+U1096,Bill Payment,9429,Monday,Afternoon
+U1050,Shopping,3439,Monday,
+U1179,Transfer,1213,Sunday,Morning
+U1078,Withdrawal,7135,Wednesday,Afternoon
+U1078,Transfer,7218,Saturday,Evening
+U1170,Transfer,5051,Tuesday,Morning
+U1189,Deposit,1390,Sunday,Afternoon
+U1158,Transfer,2127,Saturday,
+U1157,Bill Payment,2271,Saturday,Morning
+U1016,Withdrawal,9125,Friday,Afternoon
+U1040,Shopping,6113,Tuesday,Night
+U1170,Withdrawal,824,Wednesday,Evening
+U1180,Transfer,-266,Wednesday,Evening
+U1012,Shopping,8080,Monday,Evening
+U1080,Deposit,8682,Thursday,Afternoon
+U1153,Transfer,6332,Tuesday,Afternoon
+U1088,Shopping,6979,Monday,Morning
+U1086,Transfer,6599,Wednesday,Afternoon
+U1024,Withdrawal,5808,Sunday,Evening
+U1107,Withdrawal,5455,Saturday,Afternoon
+U1184,Shopping,8477,Sunday,Morning
+U1022,Shopping,8896,Friday,Evening
+U1160,Bill Payment,-158,Friday,Afternoon
+U1089,Transfer,7888,Wednesday,Afternoon
+U1196,Withdrawal,7270,Thursday,Morning
+U1037,Shopping,1134,Saturday,Evening
+U1143,Shopping,3327,Friday,Night
+U1157,Bill Payment,8153,Friday,Evening
+U1133,Deposit,9784,Thursday,Evening
+U1049,Shopping,5317,Thursday,Afternoon
+U1071,Transfer,727,Friday,Evening
+U1135,Bill Payment,5492,Friday,Evening
+U1068,Transfer,1767,Sunday,
+U1145,Withdrawal,2269,Friday,Morning
+U1175,Withdrawal,7885,Saturday,
+U1143,Transfer,8857,Thursday,Evening
+U1004,Shopping,9863,Monday,Morning
+U1045,Transfer,7471,Tuesday,Afternoon
+U1087,Transfer,5988,Tuesday,Night
+U1107,Shopping,4593,Thursday,Morning
+U1199,Transfer,9480,Monday,Night
+U1181,Bill Payment,348,Thursday,Evening
+U1192,Deposit,-115,Tuesday,Night
+U1103,Shopping,6216,Sunday,Morning
+U1104,Transfer,4928,Friday,Evening
+U1077,Deposit,5637,Saturday,Night
+U1002,Withdrawal,5852,Saturday,Evening
+U1131,Deposit,8050,Sunday,Night
+U1005,Shopping,5965,Saturday,Afternoon
+U1181,Withdrawal,6829,Thursday,Morning
+U1055,Withdrawal,5272,Tuesday,Evening
+U1169,Deposit,1970,Tuesday,Night
+U1078,Bill Payment,4373,Friday,Evening
+U1034,Withdrawal,3451,Saturday,Afternoon
+U1196,Transfer,1736,Monday,
+U1132,Withdrawal,4708,Thursday,Morning
+U1149,Transfer,2533,Sunday,Night
+U1169,Shopping,7821,Thursday,Morning
+U1116,Deposit,4137,Monday,Night
+U1055,Deposit,3394,Friday,
+U1179,Bill Payment,7814,Tuesday,Morning
+U1142,Withdrawal,7642,Saturday,Morning
+U1061,Bill Payment,8067,Thursday,Afternoon
+U1188,Bill Payment,9752,Monday,Night
+U1004,Deposit,8240,Thursday,
+U1083,Transfer,5936,Saturday,Evening
+U1122,Transfer,6981,Wednesday,Morning
+U1174,Shopping,1739,Sunday,Morning
+U1181,Shopping,8467,Tuesday,Night
+U1175,Shopping,625,Sunday,Night
+U1171,Deposit,9266,Thursday,Morning
+U1046,Shopping,2287,Saturday,Afternoon
+U1047,Transfer,6271,Tuesday,Morning
+U1049,Bill Payment,9614,Friday,Morning
+U1129,Transfer,1756,Thursday,Morning
+U1141,Withdrawal,4495,Thursday,Night
+U1155,Withdrawal,7021,Saturday,Afternoon
+U1040,Deposit,5995,Sunday,Night
+U1089,Shopping,3605,Friday,Afternoon
+U1189,Shopping,-343,Wednesday,Morning
+U1188,Withdrawal,1759,Thursday,Evening
+U1155,Shopping,3209,Sunday,Afternoon
+U1181,Shopping,9056,Monday,Evening
+U1020,Withdrawal,-309,Friday,Night
+U1034,Withdrawal,6112,Tuesday,
+U1150,Bill Payment,6465,Tuesday,
+U1039,Deposit,6903,Saturday,Afternoon
+U1036,Shopping,7554,Saturday,Morning
+U1024,Withdrawal,9865,Saturday,Morning
+U1092,Bill Payment,8135,Friday,Evening
+U1001,Shopping,6252,Friday,Morning
+U1047,Transfer,2004,Sunday,Evening
+U1077,Shopping,9094,Saturday,Afternoon
+U1057,Shopping,2197,Friday,Morning
+U1001,Deposit,3437,Friday,Morning
+U1066,Bill Payment,5883,Sunday,Morning
+U1162,Bill Payment,5460,Wednesday,Morning
+U1152,Transfer,8366,Tuesday,Evening
+U1082,Shopping,1407,Wednesday,
+U1111,Deposit,5450,Monday,Morning
+U1103,Withdrawal,6614,Tuesday,Morning
+U1030,Bill Payment,6183,Thursday,Morning
+U1172,Deposit,5066,Thursday,Morning
+U1131,Bill Payment,9222,Thursday,
+U1047,Withdrawal,2865,Friday,Morning
+U1049,Shopping,736,Sunday,Night
+U1183,Deposit,2761,Monday,Evening
+U1112,Withdrawal,5247,Saturday,Morning
+U1122,Deposit,2135,Saturday,Morning
+U1065,Transfer,4931,Tuesday,Evening
+U1010,Deposit,7243,Tuesday,Morning
+U1021,Transfer,5777,Tuesday,Afternoon
+U1070,Transfer,2044,Thursday,
+U1195,Transfer,8208,Friday,Morning
+U1129,Withdrawal,8068,Monday,Evening
+U1156,Transfer,5316,Sunday,Afternoon
+U1126,Deposit,2321,Tuesday,Afternoon
+U1097,Bill Payment,9152,Friday,Afternoon
+U1078,Transfer,2171,Saturday,Afternoon
+U1111,Deposit,6094,Saturday,Afternoon
+U1016,Withdrawal,2924,Wednesday,Evening
+U1195,Withdrawal,7883,Tuesday,Morning
+U1167,Shopping,2238,Wednesday,Afternoon
+U1165,Withdrawal,8893,Thursday,Evening
+U1107,Bill Payment,6980,Tuesday,
+U1084,Bill Payment,31,Sunday,Evening
+U1068,Transfer,7864,Thursday,Morning
+U1044,Deposit,3896,Thursday,
+U1016,Transfer,5840,Wednesday,Evening
+U1045,Shopping,8966,Thursday,Morning
+U1075,Deposit,6678,Thursday,Afternoon
+U1156,Shopping,773,Thursday,Evening
+U1198,Bill Payment,2953,Thursday,Morning
+U1136,Transfer,4199,Sunday,Night
+U1198,Transfer,6895,Saturday,Afternoon
+U1182,Bill Payment,555,Tuesday,Night
+U1108,Bill Payment,6797,Friday,Night
+U1065,Transfer,3706,Friday,Night
+U1198,Shopping,6451,Friday,Afternoon
+U1136,Shopping,7452,Thursday,Afternoon
+U1007,Transfer,55,Monday,
+U1156,Deposit,6576,Saturday,Evening
+U1126,Withdrawal,-467,Monday,Afternoon
+U1193,Shopping,218,Sunday,Morning
+U1125,Bill Payment,9816,Sunday,Morning
+U1039,Transfer,168,Monday,Afternoon
+U1181,Deposit,3868,Saturday,Morning
+U1124,Withdrawal,4454,Tuesday,
+U1155,Withdrawal,1125,Tuesday,Afternoon
+U1147,Deposit,2107,Wednesday,Afternoon
+U1016,Bill Payment,9971,Tuesday,Morning
+U1171,Bill Payment,5236,Tuesday,Evening
+U1162,Shopping,6721,Sunday,Morning
+U1135,Deposit,4034,Monday,Evening
+U1064,Shopping,2516,Tuesday,Afternoon
+U1169,Shopping,4015,Wednesday,Morning
+U1088,Withdrawal,6107,Sunday,Afternoon
+U1178,Withdrawal,3661,Tuesday,Evening
+U1059,Shopping,-410,Thursday,Afternoon
+U1122,Transfer,7928,Wednesday,Afternoon
+U1055,Bill Payment,6566,Saturday,Evening
+U1121,Deposit,7397,Monday,Morning
+U1021,Shopping,9199,Tuesday,Night
+U1062,Bill Payment,3797,Tuesday,Afternoon
+U1103,Withdrawal,307,Monday,Afternoon
+U1016,Bill Payment,2564,Wednesday,Evening
+U1047,Deposit,6733,Wednesday,
+U1001,Deposit,7574,Wednesday,Night
+U1066,Withdrawal,1920,Monday,Evening
+U1191,Transfer,-106,Tuesday,Morning
+U1022,Withdrawal,895,Sunday,Night
+U1044,Bill Payment,8282,Wednesday,Evening
+U1066,Transfer,553,Saturday,Evening
+U1104,Withdrawal,2697,Friday,Afternoon
+U1140,Transfer,1447,Tuesday,Night
+U1175,Shopping,3068,Wednesday,Morning
+U1177,Shopping,7135,Friday,Night
+U1042,Transfer,429,Wednesday,Afternoon
+U1109,Withdrawal,7871,Thursday,Evening
+U1045,Withdrawal,265,Thursday,Evening
+U1085,Bill Payment,1212,Thursday,Evening
+U1024,Bill Payment,266,Friday,Morning
+U1191,Withdrawal,6863,Wednesday,Evening
+U1131,Deposit,6896,Saturday,Afternoon
+U1121,Bill Payment,1768,Saturday,Evening
+U1030,Transfer,4131,Tuesday,
+U1169,Bill Payment,7007,Wednesday,Afternoon
+U1010,Shopping,194,Friday,Evening
+U1122,Shopping,7827,Monday,Afternoon
+U1154,Deposit,439,Thursday,Afternoon
+U1011,Withdrawal,7691,Wednesday,Morning
+U1062,Bill Payment,346,Monday,Morning
+U1128,Deposit,6200,Saturday,Night
+U1102,Withdrawal,8734,Monday,Afternoon
+U1189,Deposit,6295,Monday,Afternoon
+U1199,Withdrawal,713,Saturday,Evening
+U1011,Shopping,7684,Thursday,Evening
+U1169,Shopping,4849,Tuesday,Afternoon
+U1173,Deposit,9093,Tuesday,Morning
+U1164,Shopping,3260,Saturday,Night
+U1049,Withdrawal,5109,Tuesday,
+U1141,Bill Payment,1470,Monday,Evening
+U1051,Bill Payment,8764,Monday,Afternoon
+U1195,Transfer,970,Tuesday,Afternoon
+U1190,Bill Payment,4928,Thursday,Evening
+U1118,Transfer,8167,Tuesday,Evening
+U1082,Withdrawal,4086,Wednesday,Morning
+U1049,Shopping,3101,Thursday,
+U1047,Shopping,7621,Saturday,Morning
+U1001,Deposit,211,Thursday,Morning
+U1022,Bill Payment,1038,Wednesday,Night
+U1160,Transfer,223,Wednesday,Night
+U1117,Withdrawal,3661,Monday,Morning
+U1160,Transfer,9662,Sunday,Morning
+U1165,Deposit,3861,Wednesday,Morning
+U1170,Withdrawal,347,Friday,Evening
+U1138,Bill Payment,1203,Saturday,Afternoon
+U1080,Deposit,6809,Thursday,
+U1192,Deposit,2784,Thursday,Night
+U1006,Shopping,6560,Thursday,Morning
+U1196,Withdrawal,4065,Tuesday,Night
+U1057,Withdrawal,6443,Tuesday,
+U1074,Withdrawal,6636,Sunday,Morning
+U1039,Bill Payment,4186,Tuesday,Afternoon
+U1052,Bill Payment,3022,Thursday,Night
+U1197,Shopping,-234,Saturday,Afternoon
+U1020,Deposit,-1,Friday,Evening
+U1172,Withdrawal,4456,Wednesday,Night
+U1165,Shopping,9071,Thursday,Afternoon
+U1159,Bill Payment,1177,Saturday,Evening
+U1181,Shopping,2736,Saturday,Evening
+U1046,Bill Payment,4869,Sunday,
+U1077,Shopping,2621,Sunday,Afternoon
+U1013,Bill Payment,517,Monday,Evening
+U1032,Deposit,1447,Monday,Afternoon
+U1158,Transfer,9807,Thursday,Morning
+U1172,Withdrawal,5245,Friday,Morning
+U1153,Transfer,227,Saturday,Evening
+U1199,Shopping,9965,Sunday,Afternoon
+U1150,Shopping,3596,Saturday,Morning
+U1081,Bill Payment,221,Tuesday,Morning
+U1072,Transfer,5661,Friday,Evening
+U1015,Shopping,5401,Saturday,
+U1009,Bill Payment,4073,Friday,Evening
+U1041,Shopping,454,Friday,Morning
+U1199,Deposit,8290,Tuesday,Morning
+U1033,Bill Payment,-110,Monday,Morning
+U1115,Transfer,3295,Wednesday,Afternoon
+U1140,Bill Payment,9778,Thursday,Morning
+U1068,Bill Payment,6257,Sunday,Night
+U1033,Deposit,-330,Friday,Morning
+U1068,Bill Payment,1725,Saturday,Night
+U1015,Deposit,2137,Friday,Afternoon
+U1111,Shopping,985,Wednesday,Afternoon
+U1029,Deposit,3620,Tuesday,
+U1090,Shopping,826,Saturday,Morning
+U1093,Deposit,5067,Wednesday,Night
+U1160,Transfer,1002,Tuesday,Evening
+U1066,Transfer,1763,Tuesday,Night
+U1093,Shopping,-166,Saturday,Evening
+U1086,Withdrawal,779,Friday,Morning
+U1071,Shopping,5894,Friday,Morning
+U1104,Shopping,8376,Saturday,
+U1049,Bill Payment,8169,Tuesday,Night
+U1151,Deposit,2711,Saturday,Evening
+U1109,Shopping,2462,Saturday,Morning
+U1043,Transfer,7516,Saturday,Afternoon
+U1143,Transfer,-489,Tuesday,Night
+U1153,Deposit,4874,Monday,Night
+U1102,Bill Payment,6643,Tuesday,Night
+U1032,Withdrawal,-344,Sunday,Morning
+U1085,Shopping,4766,Thursday,Evening
+U1172,Deposit,2923,Thursday,Morning
+U1167,Shopping,6018,Wednesday,Morning
+U1001,Shopping,5294,Saturday,Afternoon
+U1170,Transfer,2858,Monday,Night
+U1198,Transfer,2708,Saturday,Afternoon
+U1042,Transfer,6070,Tuesday,Evening
+U1119,Deposit,8774,Thursday,Night
+U1076,Transfer,1826,Sunday,Afternoon
+U1160,Deposit,8451,Thursday,Evening
+U1137,Withdrawal,8777,Thursday,Evening
+U1198,Shopping,9578,Saturday,Night
+U1116,Transfer,7411,Saturday,Morning
+U1096,Deposit,5329,Tuesday,Afternoon
+U1175,Transfer,64,Friday,Night
+U1152,Bill Payment,-245,Tuesday,
+U1130,Shopping,5813,Saturday,Night
+U1063,Withdrawal,3575,Sunday,Evening
+U1185,Transfer,6570,Thursday,Night
+U1154,Withdrawal,6406,Tuesday,Afternoon
+U1016,Withdrawal,1526,Monday,Evening
+U1162,Bill Payment,5828,Wednesday,Night
+U1114,Withdrawal,9292,Wednesday,Afternoon
+U1195,Transfer,1045,Saturday,Evening
+U1073,Withdrawal,9946,Tuesday,Morning
+U1065,Withdrawal,8637,Thursday,Afternoon
+U1156,Bill Payment,2567,Sunday,
+U1101,Deposit,3173,Friday,
+U1167,Transfer,7479,Thursday,
+U1041,Transfer,4832,Thursday,Night
+U1142,Bill Payment,6681,Sunday,Evening
+U1098,Transfer,3149,Wednesday,Afternoon
+U1084,Deposit,5165,Sunday,Morning
+U1011,Bill Payment,1045,Tuesday,
+U1124,Deposit,-152,Monday,
+U1185,Deposit,3750,Wednesday,Evening
+U1050,Transfer,152,Saturday,Night
+U1040,Transfer,6881,Monday,Afternoon
+U1176,Withdrawal,728,Wednesday,Afternoon
+U1030,Shopping,1075,Thursday,Night
+U1030,Shopping,483,Thursday,
+U1178,Shopping,8378,Monday,Morning
+U1069,Bill Payment,8221,Monday,Morning
+U1105,Withdrawal,1267,Tuesday,Evening
+U1183,Bill Payment,5502,Friday,Evening
+U1065,Shopping,3361,Sunday,
+U1172,Withdrawal,3379,Friday,
+U1171,Deposit,7351,Thursday,Afternoon
+U1080,Bill Payment,9933,Thursday,Morning
+U1129,Deposit,6939,Monday,Morning
+U1115,Bill Payment,5988,Monday,Afternoon
+U1139,Transfer,2629,Sunday,Morning
+U1191,Bill Payment,5174,Tuesday,Afternoon
+U1133,Transfer,8385,Tuesday,Evening
+U1111,Withdrawal,9135,Friday,Afternoon
+U1015,Bill Payment,6224,Saturday,Morning
+U1018,Deposit,6519,Wednesday,Morning
+U1196,Deposit,3493,Tuesday,Morning
+U1079,Shopping,6675,Friday,Morning
+U1169,Bill Payment,8121,Thursday,Afternoon
+U1158,Withdrawal,6528,Saturday,Evening
+U1087,Transfer,6734,Tuesday,Afternoon
+U1145,Bill Payment,4818,Wednesday,Evening
+U1124,Withdrawal,3788,Monday,Morning
+U1099,Bill Payment,8509,Sunday,Afternoon
+U1155,Withdrawal,676,Friday,Afternoon
+U1147,Bill Payment,2554,Monday,Morning
+U1118,Transfer,4562,Tuesday,Afternoon
+U1186,Shopping,7160,Sunday,Morning
+U1037,Deposit,3749,Wednesday,Afternoon
+U1068,Deposit,1639,Saturday,Morning
+U1037,Withdrawal,5546,Tuesday,Afternoon
+U1040,Shopping,-316,Wednesday,Afternoon
+U1161,Transfer,6686,Tuesday,Afternoon
+U1044,Bill Payment,1337,Wednesday,Morning
+U1048,Transfer,201,Thursday,
+U1016,Deposit,2613,Saturday,Morning
+U1079,Shopping,1242,Saturday,Morning
+U1173,Withdrawal,2607,Saturday,Afternoon
+U1009,Bill Payment,3370,Friday,Morning
+U1071,Shopping,3993,Sunday,Night
+U1116,Deposit,2081,Monday,Afternoon
+U1133,Bill Payment,776,Tuesday,Morning
+U1139,Transfer,5291,Sunday,Morning
+U1130,Withdrawal,5437,Tuesday,Evening
+U1032,Shopping,4529,Saturday,Morning
+U1038,Deposit,9993,Thursday,Afternoon
+U1103,Shopping,6213,Sunday,
+U1002,Transfer,3857,Monday,Morning
+U1109,Transfer,1122,Thursday,Afternoon
+U1173,Transfer,5868,Monday,Night
+U1071,Withdrawal,6690,Friday,Night
+U1115,Deposit,2490,Wednesday,Afternoon
+U1195,Shopping,6180,Thursday,Night
+U1159,Bill Payment,6722,Friday,Afternoon
+U1183,Deposit,2266,Monday,Night
+U1024,Bill Payment,79,Tuesday,Evening
+U1049,Deposit,2771,Sunday,Evening
+U1018,Deposit,1934,Wednesday,Afternoon
+U1181,Deposit,3685,Tuesday,Morning
+U1065,Withdrawal,3259,Monday,Afternoon
+U1044,Deposit,8137,Monday,Morning
+U1198,Withdrawal,5777,Thursday,Evening
+U1073,Deposit,4687,Thursday,Afternoon
+U1130,Bill Payment,1517,Sunday,
+U1149,Bill Payment,8182,Saturday,Morning
+U1136,Deposit,4348,Thursday,Evening
+U1163,Withdrawal,5506,Tuesday,Evening
+U1058,Shopping,4750,Friday,Evening
+U1102,Shopping,632,Saturday,Evening
+U1045,Bill Payment,275,Monday,Night
+U1176,Transfer,8418,Monday,Afternoon
+U1110,Shopping,897,Monday,Night
+U1164,Transfer,8455,Monday,
+U1183,Bill Payment,8015,Wednesday,
+U1117,Deposit,9111,Saturday,Morning
+U1155,Bill Payment,988,Friday,Evening
+U1023,Withdrawal,274,Saturday,Evening
+U1109,Shopping,4128,Tuesday,Morning
+U1091,Withdrawal,5793,Friday,Afternoon
+U1052,Transfer,-224,Sunday,Afternoon
+U1092,Transfer,5126,Friday,Evening
+U1139,Withdrawal,8351,Thursday,Evening
+U1196,Deposit,5630,Friday,Evening
+U1087,Bill Payment,9639,Wednesday,Morning
+U1011,Transfer,298,Friday,Afternoon
+U1053,Withdrawal,1361,Monday,Evening
+U1171,Shopping,963,Saturday,Morning
+U1100,Deposit,7584,Tuesday,Night
+U1197,Withdrawal,4655,Wednesday,Morning
+U1105,Shopping,4019,Sunday,
+U1177,Shopping,2601,Thursday,Afternoon
+U1016,Withdrawal,8628,Monday,Night
+U1153,Deposit,1516,Monday,Evening
+U1150,Transfer,1097,Monday,Morning
+U1136,Bill Payment,-222,Wednesday,Morning
+U1149,Shopping,9463,Sunday,
+U1128,Shopping,8101,Tuesday,Evening
+U1108,Deposit,833,Saturday,Morning
+U1115,Bill Payment,3984,Monday,Morning
+U1197,Bill Payment,2081,Tuesday,Afternoon
+U1168,Transfer,1448,Tuesday,Night
+U1055,Withdrawal,-52,Tuesday,
+U1179,Shopping,6330,Tuesday,Morning
+U1163,Bill Payment,6613,Friday,Afternoon
+U1104,Shopping,769,Sunday,Evening
+U1072,Bill Payment,2610,Monday,Evening
+U1106,Shopping,9115,Thursday,Evening
+U1021,Shopping,5427,Saturday,Afternoon
+U1053,Deposit,-309,Saturday,Evening
+U1086,Transfer,1715,Tuesday,Night
+U1124,Bill Payment,672,Monday,Afternoon
+U1007,Transfer,9266,Tuesday,Afternoon
+U1093,Transfer,-261,Tuesday,Evening
+U1020,Deposit,4983,Monday,Night
+U1043,Shopping,3662,Thursday,
+U1112,Withdrawal,4701,Wednesday,Morning
+U1085,Bill Payment,3713,Sunday,Afternoon
+U1143,Deposit,-199,Monday,Morning
+U1047,Withdrawal,108,Sunday,Evening
+U1192,Deposit,4090,Friday,Afternoon
+U1066,Deposit,8223,Tuesday,Night
+U1130,Withdrawal,-8,Tuesday,Afternoon
+U1149,Transfer,8392,Thursday,Morning
+U1146,Deposit,4745,Tuesday,Afternoon
+U1194,Shopping,3992,Wednesday,Evening
+U1148,Withdrawal,4240,Wednesday,Night
+U1052,Deposit,3163,Monday,Evening
+U1062,Deposit,8679,Sunday,Evening
+U1102,Shopping,8016,Monday,Afternoon
+U1137,Transfer,341,Thursday,Evening
+U1134,Withdrawal,770,Tuesday,Evening
+U1176,Deposit,4753,Sunday,Afternoon
+U1181,Transfer,7449,Thursday,
+U1038,Shopping,8528,Friday,Morning
+U1181,Bill Payment,4339,Saturday,Night
+U1131,Transfer,681,Sunday,Evening
+U1032,Withdrawal,5522,Saturday,Afternoon
+U1087,Bill Payment,2779,Wednesday,Afternoon
+U1110,Transfer,-109,Sunday,
+U1090,Withdrawal,7590,Saturday,Night
+U1047,Transfer,7886,Wednesday,Morning
+U1074,Transfer,3721,Tuesday,Morning
+U1026,Shopping,9494,Tuesday,
+U1116,Deposit,9090,Wednesday,
+U1013,Bill Payment,7145,Wednesday,Night
+U1055,Withdrawal,9470,Saturday,Morning
+U1095,Deposit,118,Friday,Afternoon
+U1169,Withdrawal,4298,Tuesday,Evening
+U1114,Deposit,9947,Friday,Evening
+U1126,Transfer,4358,Thursday,
+U1169,Transfer,718,Sunday,Morning
+U1004,Deposit,3756,Wednesday,Morning
+U1179,Withdrawal,8152,Wednesday,Afternoon
+U1021,Withdrawal,470,Thursday,
+U1105,Withdrawal,4015,Tuesday,Evening
+U1106,Transfer,4522,Saturday,Evening
+U1152,Shopping,8408,Friday,Night
+U1119,Deposit,4905,Saturday,Evening
+U1095,Withdrawal,2883,Thursday,Afternoon
+U1022,Withdrawal,3265,Saturday,
+U1037,Transfer,3054,Tuesday,
+U1139,Deposit,8001,Sunday,Afternoon
+U1086,Transfer,3732,Monday,Night
+U1097,Bill Payment,1908,Saturday,Afternoon
+U1064,Withdrawal,2631,Friday,Night
+U1007,Withdrawal,3499,Thursday,Night
+U1166,Deposit,754,Friday,
+U1191,Bill Payment,9734,Sunday,Evening
+U1084,Deposit,2238,Sunday,Morning
+U1075,Deposit,8390,Tuesday,Evening
+U1175,Deposit,906,Tuesday,Morning
+U1035,Bill Payment,8680,Friday,Morning
+U1159,Shopping,4923,Friday,Afternoon
+U1132,Deposit,1571,Monday,Evening
+U1176,Transfer,3478,Saturday,Night
+U1186,Transfer,3628,Tuesday,Afternoon
+U1190,Bill Payment,5566,Friday,Morning
+U1040,Bill Payment,5566,Monday,
+U1010,Deposit,3521,Wednesday,
+U1007,Shopping,8889,Saturday,Afternoon
+U1013,Bill Payment,4098,Friday,Afternoon
+U1191,Transfer,3525,Wednesday,Evening
+U1069,Shopping,182,Sunday,Morning
+U1152,Withdrawal,202,Wednesday,Evening
+U1111,Withdrawal,2608,Friday,Afternoon
+U1073,Bill Payment,1767,Sunday,Evening
+U1021,Bill Payment,6399,Tuesday,Evening
+U1098,Transfer,1194,Monday,Evening
+U1078,Bill Payment,5041,Wednesday,Night
+U1186,Transfer,602,Monday,Night
+U1037,Shopping,9023,Friday,
+U1126,Withdrawal,852,Sunday,Afternoon
+U1144,Deposit,6791,Tuesday,Afternoon
+U1063,Bill Payment,5187,Sunday,Morning
+U1142,Shopping,7352,Wednesday,
+U1068,Shopping,3575,Thursday,Night
+U1119,Transfer,9603,Tuesday,Morning
+U1111,Deposit,109,Thursday,Evening
+U1114,Deposit,847,Friday,
+U1133,Transfer,9725,Wednesday,Morning
+U1006,Transfer,282,Saturday,
+U1182,Shopping,52,Monday,Evening
+U1032,Deposit,9182,Saturday,Night
+U1028,Deposit,6516,Wednesday,Morning
+U1093,Transfer,5050,Wednesday,Evening
+U1188,Transfer,8906,Wednesday,Night
+U1051,Bill Payment,6471,Monday,Evening
+U1191,Transfer,3001,Sunday,Morning
+U1099,Transfer,7802,Saturday,Morning
+U1130,Transfer,-339,Friday,
+U1083,Transfer,1883,Friday,Evening
+U1002,Bill Payment,9629,Wednesday,
+U1037,Withdrawal,3519,Tuesday,Afternoon
+U1105,Transfer,-86,Friday,Evening
+U1144,Bill Payment,6243,Monday,Night
+U1174,Withdrawal,7355,Monday,
+U1033,Withdrawal,6452,Wednesday,Morning
+U1009,Bill Payment,6851,Tuesday,Afternoon
+U1183,Withdrawal,8395,Sunday,Afternoon
+U1122,Deposit,5631,Friday,Afternoon
+U1170,Deposit,1497,Wednesday,Evening
+U1105,Transfer,1053,Sunday,Morning
+U1116,Deposit,313,Wednesday,Afternoon
+U1057,Deposit,5184,Thursday,Afternoon
+U1078,Shopping,5103,Tuesday,Morning
+U1043,Deposit,5446,Monday,
+U1046,Withdrawal,9542,Friday,Morning
+U1039,Transfer,9983,Friday,Morning
+U1106,Withdrawal,2293,Sunday,Afternoon
+U1152,Transfer,8025,Thursday,Evening
+U1070,Transfer,2496,Thursday,Afternoon
+U1084,Transfer,4643,Friday,Evening
+U1090,Withdrawal,7173,Tuesday,Afternoon
+U1146,Deposit,6343,Wednesday,
+U1048,Withdrawal,3113,Friday,Morning
+U1053,Bill Payment,3070,Monday,Morning
+U1069,Deposit,6941,Saturday,Evening
+U1108,Bill Payment,3351,Thursday,Morning
+U1092,Deposit,2670,Sunday,Morning
+U1043,Bill Payment,4081,Wednesday,Evening
+U1005,Bill Payment,1327,Sunday,Afternoon
+U1120,Bill Payment,6284,Sunday,Night
+U1184,Withdrawal,103,Thursday,Afternoon
+U1182,Withdrawal,6559,Wednesday,Evening
+U1045,Withdrawal,8064,Friday,Night
+U1121,Deposit,5118,Saturday,Morning
+U1075,Bill Payment,20,Saturday,Evening
+U1097,Deposit,5390,Sunday,Afternoon
+U1058,Deposit,1157,Thursday,Morning
+U1140,Bill Payment,8551,Friday,Afternoon
+U1023,Deposit,4837,Sunday,Morning
+U1026,Shopping,6946,Saturday,Afternoon
+U1039,Withdrawal,2325,Tuesday,Morning
+U1156,Withdrawal,6990,Monday,Afternoon
+U1033,Shopping,8423,Friday,Evening
+U1048,Shopping,8427,Friday,Evening
+U1181,Deposit,886,Monday,Evening
+U1077,Shopping,5907,Monday,Afternoon
+U1096,Shopping,3933,Saturday,Morning
+U1033,Deposit,8527,Sunday,Night
+U1156,Transfer,8567,Sunday,Afternoon
+U1048,Deposit,8014,Saturday,Night
+U1046,Transfer,8539,Friday,Afternoon
+U1154,Deposit,-455,Monday,Evening
+U1028,Transfer,6825,Monday,Morning
+U1098,Withdrawal,2678,Monday,Evening
+U1142,Withdrawal,5977,Friday,Evening
+U1077,Bill Payment,8957,Thursday,Morning
+U1115,Transfer,6804,Sunday,Morning
+U1062,Bill Payment,-44,Tuesday,Evening
+U1031,Transfer,2615,Sunday,Afternoon
+U1069,Deposit,3783,Monday,Night
+U1200,Withdrawal,5259,Saturday,Evening
+U1031,Deposit,6693,Saturday,Evening
+U1017,Transfer,602,Monday,Morning
+U1178,Withdrawal,8584,Sunday,Night
+U1104,Withdrawal,3280,Saturday,
+U1066,Shopping,456,Wednesday,Afternoon
+U1200,Deposit,-378,Friday,Night
+U1150,Bill Payment,6568,Tuesday,Afternoon
+U1009,Transfer,8123,Monday,Night
+U1011,Withdrawal,5731,Monday,Afternoon
+U1020,Withdrawal,1221,Friday,Morning
+U1012,Deposit,7455,Tuesday,Afternoon
+U1046,Deposit,5661,Wednesday,Afternoon
+U1002,Deposit,3698,Saturday,Afternoon
+U1002,Transfer,1526,Monday,Afternoon
+U1072,Shopping,6596,Friday,Afternoon
+U1048,Deposit,8525,Tuesday,Afternoon
+U1039,Shopping,7594,Saturday,Evening
+U1008,Bill Payment,4663,Sunday,
+U1148,Withdrawal,6510,Monday,Afternoon
+U1114,Bill Payment,7822,Tuesday,Night
+U1065,Deposit,4703,Tuesday,Evening
+U1200,Bill Payment,5666,Tuesday,Night
+U1061,Deposit,1676,Tuesday,
+U1005,Withdrawal,9520,Thursday,Evening
+U1136,Shopping,5545,Monday,Night
+U1166,Withdrawal,8733,Sunday,Morning
+U1141,Shopping,5115,Saturday,Morning
+U1043,Shopping,1584,Tuesday,Night
+U1169,Transfer,9810,Thursday,
+U1012,Deposit,2524,Thursday,Afternoon
+U1147,Deposit,4917,Saturday,Evening
+U1198,Deposit,1758,Thursday,Evening
+U1042,Shopping,4725,Friday,Morning
+U1108,Bill Payment,7394,Friday,Night
+U1179,Withdrawal,6484,Monday,Morning
+U1084,Bill Payment,6076,Sunday,Morning
+U1035,Deposit,7079,Wednesday,Morning
+U1038,Bill Payment,2036,Wednesday,Evening
+U1037,Bill Payment,5219,Monday,Morning
+U1139,Withdrawal,6245,Friday,Morning
+U1102,Withdrawal,1781,Thursday,Evening
+U1149,Deposit,9536,Monday,Night
+U1073,Bill Payment,6679,Saturday,Evening
+U1104,Bill Payment,9443,Monday,Morning
+U1039,Transfer,3002,Friday,Evening
+U1002,Transfer,2704,Sunday,
+U1099,Withdrawal,5265,Sunday,Afternoon
+U1101,Shopping,1723,Friday,Evening
+U1183,Withdrawal,5078,Monday,Morning
+U1061,Withdrawal,9875,Monday,Morning
+U1072,Shopping,9337,Monday,Afternoon
+U1023,Withdrawal,6199,Saturday,Afternoon
+U1175,Transfer,4282,Thursday,Evening
+U1003,Withdrawal,8849,Saturday,Afternoon
+U1181,Withdrawal,8672,Saturday,Morning
+U1008,Deposit,553,Friday,Night
+U1088,Deposit,2875,Saturday,Morning
+U1189,Bill Payment,1234,Friday,Afternoon
+U1039,Shopping,6817,Saturday,Evening
+U1187,Withdrawal,-459,Sunday,Night
+U1198,Shopping,7557,Friday,Afternoon
+U1198,Shopping,8682,Saturday,Afternoon
+U1192,Transfer,4894,Thursday,Evening
+U1094,Deposit,1402,Thursday,Evening
+U1101,Bill Payment,5273,Monday,Afternoon
+U1138,Withdrawal,4788,Sunday,Afternoon
+U1025,Transfer,6154,Tuesday,Morning
+U1131,Transfer,6935,Wednesday,Afternoon
+U1105,Bill Payment,3907,Saturday,Morning
+U1178,Bill Payment,3984,Sunday,Evening
+U1120,Shopping,3696,Wednesday,
+U1046,Transfer,3910,Thursday,Morning
+U1120,Deposit,8168,Friday,Night
+U1066,Deposit,1054,Wednesday,Evening
+U1165,Bill Payment,3919,Wednesday,Morning
+U1021,Bill Payment,6651,Tuesday,Afternoon
+U1161,Transfer,4153,Thursday,Afternoon
+U1050,Transfer,8862,Monday,Morning
+U1089,Transfer,1570,Monday,Morning
+U1076,Shopping,7046,Tuesday,Afternoon
+U1117,Shopping,5644,Thursday,Afternoon
+U1196,Shopping,2484,Tuesday,Night
+U1098,Deposit,1618,Thursday,Morning
+U1168,Deposit,8094,Saturday,
+U1029,Deposit,3142,Saturday,Afternoon
+U1188,Deposit,2671,Sunday,Evening
+U1029,Transfer,5760,Saturday,
+U1144,Withdrawal,3710,Monday,Morning
+U1030,Shopping,9079,Monday,Evening
+U1170,Shopping,4577,Saturday,Evening
+U1082,Shopping,7385,Thursday,Afternoon
+U1134,Withdrawal,4216,Sunday,Night
+U1024,Withdrawal,8024,Wednesday,Morning
+U1118,Transfer,-497,Sunday,Morning
+U1163,Deposit,8533,Monday,Afternoon
+U1023,Bill Payment,1872,Tuesday,Evening
+U1141,Bill Payment,8055,Tuesday,
+U1114,Withdrawal,4258,Thursday,Morning
+U1108,Shopping,3262,Thursday,Evening
+U1087,Transfer,9175,Thursday,Morning
+U1172,Shopping,3175,Saturday,
+U1180,Bill Payment,3931,Monday,Afternoon
+U1159,Shopping,6536,Saturday,Morning
+U1076,Shopping,3436,Thursday,Evening
+U1060,Withdrawal,-253,Tuesday,Morning
+U1100,Transfer,9840,Tuesday,Afternoon
+U1110,Transfer,7559,Thursday,Afternoon
+U1036,Shopping,729,Wednesday,Morning
+U1024,Shopping,7821,Sunday,Morning
+U1182,Bill Payment,8216,Wednesday,Afternoon
+U1125,Shopping,7396,Monday,Morning
+U1110,Transfer,3322,Saturday,Evening
+U1076,Withdrawal,-469,Monday,Morning
+U1033,Deposit,2584,Friday,Morning
+U1197,Withdrawal,4581,Friday,
+U1134,Deposit,6742,Wednesday,Afternoon
+U1101,Deposit,1498,Sunday,Morning
+U1018,Withdrawal,6418,Friday,Evening
+U1160,Bill Payment,5994,Tuesday,Morning
+U1091,Deposit,8847,Friday,Afternoon
+U1114,Shopping,9126,Friday,Afternoon
+U1080,Shopping,9490,Wednesday,Morning
+U1125,Bill Payment,4362,Tuesday,Night
+U1042,Transfer,3976,Monday,Morning
+U1067,Bill Payment,9338,Thursday,Night
+U1079,Shopping,4696,Sunday,Morning
+U1155,Shopping,2215,Wednesday,Evening
+U1035,Transfer,6935,Monday,Morning
+U1178,Shopping,2819,Friday,
+U1134,Bill Payment,3534,Tuesday,Afternoon
+U1196,Deposit,474,Monday,Morning
+U1114,Withdrawal,9135,Tuesday,Morning
+U1051,Deposit,2353,Saturday,Afternoon
+U1020,Shopping,2168,Thursday,Night
+U1032,Deposit,8627,Monday,Morning
+U1164,Withdrawal,7584,Saturday,
+U1017,Transfer,2113,Thursday,Morning
+U1157,Deposit,1866,Tuesday,Afternoon
+U1071,Shopping,3550,Wednesday,Evening
+U1104,Deposit,1872,Saturday,Afternoon
+U1134,Bill Payment,6621,Friday,
+U1157,Withdrawal,7875,Friday,Night
+U1030,Bill Payment,3233,Saturday,Afternoon
+U1010,Shopping,4575,Wednesday,Evening
+U1113,Transfer,4259,Wednesday,Night
+U1122,Shopping,6751,Tuesday,Morning
+U1146,Transfer,2295,Saturday,Morning
+U1057,Bill Payment,6324,Friday,Afternoon
+U1011,Bill Payment,9510,Monday,Afternoon
+U1190,Transfer,7189,Friday,Afternoon
+U1167,Transfer,9320,Tuesday,Night
+U1158,Transfer,4103,Thursday,Evening
+U1137,Shopping,-299,Thursday,Afternoon
+U1145,Withdrawal,5830,Tuesday,Night
+U1066,Transfer,3013,Monday,Night
+U1199,Transfer,1159,Tuesday,Afternoon
+U1099,Deposit,4456,Monday,Morning
+U1015,Transfer,8522,Sunday,Evening
+U1135,Withdrawal,6163,Sunday,Evening
+U1079,Withdrawal,70,Friday,
+U1164,Deposit,3658,Tuesday,Morning
+U1147,Deposit,1483,Sunday,Morning
+U1179,Withdrawal,7997,Thursday,Morning
+U1083,Shopping,7832,Tuesday,Morning
+U1198,Transfer,69,Wednesday,Morning
+U1065,Bill Payment,6484,Wednesday,
+U1147,Bill Payment,7873,Friday,Morning
+U1162,Withdrawal,7920,Friday,Evening
+U1146,Bill Payment,7576,Sunday,Evening
+U1049,Deposit,5721,Tuesday,Evening
+U1023,Deposit,1859,Tuesday,Night
+U1106,Withdrawal,6630,Wednesday,Afternoon
+U1200,Deposit,7017,Friday,Night
+U1092,Bill Payment,8262,Friday,Afternoon
+U1129,Bill Payment,6006,Saturday,Morning
+U1169,Shopping,6019,Monday,Night
+U1137,Shopping,249,Friday,Afternoon
+U1184,Deposit,-257,Thursday,Afternoon
+U1181,Deposit,4584,Thursday,Evening
+U1123,Transfer,8636,Friday,
+U1025,Shopping,5925,Monday,Evening
+U1057,Withdrawal,2378,Monday,Evening
+U1085,Deposit,2987,Thursday,
+U1085,Transfer,1799,Tuesday,Night
+U1094,Withdrawal,633,Sunday,Night
+U1004,Bill Payment,3756,Saturday,
+U1050,Transfer,9457,Sunday,Afternoon
+U1175,Transfer,383,Wednesday,Morning
+U1048,Withdrawal,2858,Friday,Afternoon
+U1093,Bill Payment,1244,Friday,
+U1060,Bill Payment,-59,Tuesday,Evening
+U1032,Bill Payment,8368,Wednesday,Afternoon
+U1154,Deposit,8598,Monday,Morning
+U1146,Transfer,3713,Tuesday,Morning
+U1161,Bill Payment,7308,Monday,Evening
+U1050,Deposit,5470,Sunday,Morning
+U1040,Deposit,4156,Saturday,
+U1035,Withdrawal,1531,Friday,Night
+U1102,Transfer,8773,Tuesday,Morning
+U1096,Bill Payment,983,Sunday,Morning
+U1099,Shopping,9902,Wednesday,Night
+U1072,Withdrawal,917,Monday,Afternoon
+U1086,Bill Payment,4881,Thursday,Morning
+U1068,Transfer,8141,Thursday,Afternoon
+U1070,Withdrawal,6884,Tuesday,
+U1134,Shopping,6829,Saturday,Morning
+U1084,Bill Payment,9990,Sunday,Evening
+U1099,Transfer,644,Saturday,Night
+U1156,Deposit,1852,Thursday,Night
+U1072,Shopping,1433,Tuesday,Afternoon
+U1172,Transfer,2730,Wednesday,Evening
+U1159,Transfer,3807,Wednesday,Evening
+U1100,Transfer,4101,Saturday,Afternoon
+U1127,Withdrawal,4506,Thursday,Afternoon
+U1115,Shopping,6160,Sunday,Evening
+U1080,Shopping,7025,Sunday,Evening
+U1015,Withdrawal,1253,Thursday,Evening
+U1155,Transfer,5589,Tuesday,Evening
+U1172,Withdrawal,9199,Friday,Afternoon
+U1053,Withdrawal,9362,Friday,
+U1004,Withdrawal,8719,Saturday,Evening
+U1171,Transfer,1653,Friday,Evening
+U1125,Bill Payment,5000,Wednesday,Night
+U1135,Bill Payment,712,Saturday,Afternoon
+U1033,Shopping,548,Monday,Morning
+U1137,Deposit,4896,Sunday,Morning
+U1140,Shopping,1699,Sunday,Morning
+U1001,Transfer,670,Thursday,Evening
+U1007,Withdrawal,3924,Thursday,Morning
+U1023,Shopping,9590,Tuesday,Night
+U1107,Bill Payment,4108,Saturday,
+U1094,Shopping,3053,Friday,
+U1031,Bill Payment,-461,Monday,Afternoon
+U1163,Deposit,422,Wednesday,Afternoon
+U1171,Transfer,-373,Wednesday,Afternoon
+U1077,Shopping,-177,Wednesday,Afternoon
+U1120,Deposit,8205,Friday,Afternoon
+U1138,Deposit,9231,Tuesday,Afternoon
+U1115,Shopping,2844,Tuesday,Afternoon
+U1118,Deposit,1575,Tuesday,Night
+U1079,Shopping,9644,Thursday,Afternoon
+U1180,Bill Payment,1325,Wednesday,Night
+U1094,Shopping,3454,Thursday,Afternoon
+U1059,Withdrawal,2341,Saturday,Afternoon
+U1114,Deposit,8506,Sunday,Afternoon
+U1160,Shopping,5467,Friday,Morning
+U1102,Deposit,5854,Thursday,Afternoon
+U1110,Transfer,9128,Saturday,Night
+U1039,Shopping,-125,Monday,Evening
+U1035,Transfer,2226,Sunday,
+U1185,Transfer,1552,Wednesday,Night
+U1121,Transfer,5140,Tuesday,Evening
+U1053,Deposit,8125,Sunday,Afternoon
+U1035,Bill Payment,9519,Monday,Morning
+U1010,Shopping,4059,Sunday,Morning
+U1031,Deposit,5064,Wednesday,
+U1131,Withdrawal,9972,Saturday,Afternoon
+U1168,Shopping,8665,Monday,Afternoon
+U1068,Deposit,-223,Friday,
+U1050,Shopping,3283,Tuesday,Afternoon
+U1186,Transfer,8037,Thursday,Evening
+U1170,Deposit,4258,Sunday,Night
+U1064,Bill Payment,7665,Wednesday,
+U1112,Transfer,9308,Friday,Evening
+U1149,Withdrawal,4286,Friday,Morning
+U1055,Deposit,2711,Friday,Afternoon
+U1077,Bill Payment,5047,Monday,Evening
+U1174,Bill Payment,4496,Friday,Evening
+U1028,Shopping,-466,Tuesday,Evening
+U1024,Bill Payment,8711,Friday,
+U1014,Shopping,3666,Thursday,Afternoon
+U1186,Deposit,8620,Monday,Evening
+U1168,Shopping,9348,Tuesday,Afternoon
+U1142,Deposit,6317,Thursday,
+U1175,Withdrawal,3495,Wednesday,Afternoon
+U1180,Bill Payment,5538,Sunday,Night
+U1196,Deposit,2397,Wednesday,Night
+U1157,Withdrawal,5913,Saturday,Morning
+U1063,Shopping,8655,Monday,Evening
+U1018,Bill Payment,9100,Monday,Night
+U1040,Transfer,7889,Wednesday,Morning
+U1189,Bill Payment,4118,Thursday,Night
+U1031,Deposit,6843,Friday,Afternoon
+U1083,Deposit,9219,Thursday,Afternoon
+U1003,Shopping,3522,Tuesday,Night
+U1073,Transfer,4010,Tuesday,Night
+U1164,Shopping,-472,Sunday,Morning
+U1078,Shopping,6151,Monday,Morning
+U1045,Withdrawal,9283,Friday,Afternoon
+U1023,Bill Payment,6080,Sunday,Morning
+U1130,Withdrawal,5447,Tuesday,Morning
+U1024,Withdrawal,6569,Sunday,Morning
+U1041,Withdrawal,3741,Sunday,Evening
+U1107,Deposit,2878,Wednesday,Afternoon
+U1146,Transfer,7835,Monday,Morning
+U1159,Transfer,3843,Saturday,Night
+U1169,Transfer,3581,Sunday,Evening
+U1043,Withdrawal,1317,Saturday,Morning
+U1049,Transfer,3495,Monday,Afternoon
+U1018,Deposit,110,Wednesday,Morning
+U1084,Shopping,5244,Tuesday,Morning
+U1090,Shopping,5313,Wednesday,Afternoon
+U1066,Bill Payment,3348,Tuesday,Morning
+U1089,Deposit,813,Tuesday,Evening
+U1069,Shopping,360,Wednesday,
+U1047,Transfer,836,Sunday,Morning
+U1139,Transfer,9404,Saturday,Afternoon
+U1082,Deposit,4554,Friday,
+U1009,Shopping,7960,Monday,Evening
+U1020,Withdrawal,8532,Thursday,Morning
+U1138,Transfer,1521,Thursday,Night
+U1195,Withdrawal,5500,Sunday,Afternoon
+U1058,Transfer,3829,Saturday,Morning
+U1041,Shopping,3081,Monday,Night
+U1109,Deposit,1850,Sunday,Morning
+U1009,Bill Payment,5835,Tuesday,Morning
+U1048,Withdrawal,1060,Tuesday,Evening
+U1152,Bill Payment,6655,Monday,Morning
+U1098,Withdrawal,1912,Saturday,Night
+U1098,Withdrawal,2681,Tuesday,Afternoon
+U1006,Deposit,6864,Monday,Morning
+U1073,Transfer,4550,Sunday,Morning
+U1130,Transfer,842,Tuesday,
+U1153,Shopping,7633,Sunday,Evening
+U1066,Deposit,5987,Thursday,Morning
+U1174,Shopping,5018,Sunday,Morning
+U1066,Transfer,628,Friday,Evening
+U1178,Transfer,8469,Tuesday,Evening
+U1131,Shopping,-437,Friday,Morning
+U1142,Withdrawal,2341,Monday,Evening
+U1108,Withdrawal,4643,Friday,Night
+U1035,Shopping,6863,Wednesday,Night
+U1092,Deposit,8258,Wednesday,Afternoon
+U1049,Bill Payment,4754,Thursday,Evening
+U1038,Shopping,2398,Wednesday,Morning
+U1048,Bill Payment,4722,Friday,Morning
+U1199,Transfer,2083,Saturday,Afternoon
+U1054,Bill Payment,9260,Monday,Afternoon
+U1189,Shopping,9668,Wednesday,Afternoon
+U1182,Bill Payment,1072,Saturday,Morning
+U1135,Withdrawal,4068,Monday,Afternoon
+U1125,Withdrawal,5430,Wednesday,Morning
+U1137,Shopping,2388,Tuesday,Evening
+U1045,Transfer,6109,Friday,Morning
+U1059,Shopping,369,Saturday,Evening
+U1036,Transfer,5656,Wednesday,Morning
+U1084,Transfer,8023,Thursday,Night
+U1166,Transfer,304,Sunday,Morning
+U1152,Transfer,-246,Wednesday,Afternoon
+U1061,Shopping,9132,Monday,Night
+U1119,Transfer,-247,Tuesday,Morning
+U1057,Bill Payment,7319,Thursday,Evening
+U1098,Deposit,2676,Friday,Morning
+U1052,Transfer,4379,Monday,Morning
+U1195,Withdrawal,3234,Monday,Evening
+U1180,Bill Payment,8808,Friday,Evening
+U1185,Withdrawal,2709,Monday,
+U1063,Deposit,4206,Wednesday,Morning
+U1117,Shopping,1439,Thursday,Evening
+U1117,Shopping,183,Thursday,Morning
+U1149,Transfer,4122,Wednesday,
+U1111,Shopping,256,Saturday,Morning
+U1116,Deposit,5221,Tuesday,
+U1151,Transfer,1502,Thursday,Morning
+U1085,Transfer,3662,Tuesday,Night
+U1087,Transfer,8165,Wednesday,Morning
+U1197,Withdrawal,977,Saturday,Evening
+U1017,Deposit,4805,Monday,Night
+U1184,Bill Payment,-16,Saturday,Night
+U1005,Withdrawal,6549,Thursday,
+U1109,Bill Payment,8899,Wednesday,Afternoon
+U1126,Deposit,2633,Sunday,Afternoon
+U1082,Withdrawal,2655,Friday,Morning
+U1093,Shopping,7953,Tuesday,
+U1189,Bill Payment,5094,Tuesday,
+U1062,Deposit,2549,Saturday,Evening
+U1020,Deposit,7161,Thursday,Afternoon
+U1111,Bill Payment,8136,Saturday,
+U1187,Shopping,2544,Wednesday,Morning
+U1049,Withdrawal,3504,Tuesday,
+U1013,Deposit,3224,Tuesday,Night
+U1175,Bill Payment,2049,Tuesday,Afternoon
+U1019,Withdrawal,6489,Tuesday,Morning
+U1113,Withdrawal,6390,Saturday,Afternoon
+U1035,Bill Payment,7293,Tuesday,
+U1046,Transfer,9498,Monday,Morning
+U1199,Transfer,86,Wednesday,Morning
+U1154,Transfer,466,Wednesday,Night
+U1029,Bill Payment,8864,Wednesday,Night
+U1171,Withdrawal,5267,Wednesday,Morning
+U1103,Withdrawal,369,Saturday,Morning
+U1196,Deposit,388,Thursday,Evening
+U1012,Shopping,2214,Sunday,Evening
+U1184,Shopping,9047,Saturday,Night
+U1010,Deposit,8197,Wednesday,Evening
+U1147,Withdrawal,974,Wednesday,Afternoon
+U1146,Deposit,5267,Friday,Night
+U1116,Withdrawal,6961,Friday,Morning
+U1052,Deposit,2193,Saturday,Night
+U1132,Deposit,4389,Tuesday,
+U1010,Deposit,7040,Thursday,Morning
+U1138,Withdrawal,347,Friday,Evening
+U1010,Withdrawal,4375,Friday,Evening
+U1012,Shopping,2101,Monday,Afternoon
+U1113,Withdrawal,6327,Sunday,Morning
+U1047,Shopping,9202,Tuesday,Afternoon
+U1037,Shopping,3846,Saturday,Night
+U1023,Transfer,9804,Saturday,Evening
+U1108,Withdrawal,7461,Sunday,Night
+U1106,Deposit,8647,Wednesday,Morning
+U1101,Transfer,4317,Sunday,Morning
+U1076,Transfer,5568,Friday,Afternoon
+U1035,Deposit,3837,Friday,Morning
+U1117,Transfer,5432,Saturday,Evening
+U1114,Bill Payment,5149,Saturday,Evening
+U1162,Withdrawal,7721,Sunday,Morning
+U1128,Shopping,5763,Tuesday,Evening
+U1025,Bill Payment,2427,Thursday,Evening
+U1042,Withdrawal,8861,Thursday,Morning
+U1017,Withdrawal,9968,Wednesday,
+U1006,Transfer,6633,Wednesday,Night
+U1126,Bill Payment,-423,Wednesday,Evening
+U1176,Withdrawal,1868,Saturday,Morning
+U1001,Transfer,9774,Wednesday,Evening
+U1188,Shopping,90,Tuesday,Evening
+U1052,Bill Payment,6165,Wednesday,Morning
+U1012,Bill Payment,4201,Tuesday,Morning
+U1139,Deposit,7808,Sunday,Night
+U1146,Shopping,2674,Tuesday,Morning
+U1104,Transfer,9877,Friday,Morning
+U1075,Transfer,6985,Sunday,Night
+U1025,Deposit,7452,Saturday,Night
+U1082,Withdrawal,7367,Saturday,Morning
+U1007,Deposit,132,Saturday,Afternoon
+U1077,Shopping,1542,Thursday,Evening
+U1120,Shopping,4650,Tuesday,Night
+U1163,Shopping,1547,Thursday,Afternoon
+U1032,Shopping,2262,Tuesday,Morning
+U1173,Withdrawal,792,Wednesday,Morning
+U1195,Shopping,2012,Wednesday,Evening
+U1124,Shopping,7558,Wednesday,Morning
+U1051,Bill Payment,1336,Sunday,Night
+U1165,Shopping,7771,Monday,Morning
+U1051,Transfer,8449,Saturday,Afternoon
+U1070,Bill Payment,2867,Tuesday,Afternoon
+U1199,Bill Payment,3777,Saturday,Night
+U1154,Withdrawal,8291,Tuesday,Evening
+U1075,Shopping,6049,Monday,Night
+U1101,Shopping,6598,Wednesday,
+U1113,Shopping,3405,Wednesday,Afternoon
+U1024,Bill Payment,7283,Tuesday,Morning
+U1152,Shopping,2158,Sunday,Afternoon
+U1066,Shopping,7341,Friday,Evening
+U1028,Withdrawal,4357,Monday,Evening
+U1146,Bill Payment,4442,Thursday,Evening
+U1147,Deposit,3174,Thursday,Evening
+U1144,Deposit,9031,Monday,Afternoon
+U1079,Deposit,7282,Saturday,Afternoon
+U1170,Withdrawal,4781,Wednesday,Afternoon
+U1089,Transfer,-387,Tuesday,Morning
+U1084,Deposit,4991,Tuesday,Morning
+U1009,Withdrawal,8672,Sunday,Morning
+U1098,Bill Payment,306,Sunday,Evening
+U1185,Shopping,1245,Monday,Afternoon
+U1056,Deposit,8037,Tuesday,Evening
+U1150,Withdrawal,6295,Thursday,Afternoon
+U1139,Transfer,5262,Friday,Afternoon
+U1181,Bill Payment,3830,Tuesday,
+U1157,Transfer,7722,Wednesday,
+U1091,Deposit,1905,Thursday,Night
+U1151,Transfer,2020,Tuesday,Morning
+U1170,Shopping,3552,Wednesday,
+U1038,Deposit,3748,Wednesday,Morning
+U1054,Transfer,9615,Thursday,Night
+U1113,Shopping,9017,Thursday,Afternoon
+U1134,Shopping,6683,Sunday,Night
+U1064,Transfer,3789,Wednesday,Evening
+U1019,Shopping,8781,Wednesday,Afternoon
+U1176,Shopping,1467,Wednesday,Night
+U1095,Bill Payment,5152,Saturday,
+U1102,Bill Payment,385,Tuesday,
+U1166,Transfer,582,Sunday,Night
+U1154,Withdrawal,6140,Saturday,Morning
+U1165,Shopping,9818,Wednesday,Morning
+U1073,Deposit,8304,Friday,Morning
+U1119,Shopping,8218,Saturday,Afternoon
+U1043,Transfer,1461,Wednesday,Morning
+U1083,Bill Payment,571,Wednesday,Morning
+U1035,Transfer,6742,Sunday,
+U1049,Bill Payment,7230,Monday,Afternoon
+U1164,Shopping,2038,Thursday,Evening
+U1030,Deposit,2621,Sunday,Morning
+U1059,Deposit,9835,Tuesday,Afternoon
+U1142,Shopping,422,Saturday,Afternoon
+U1095,Transfer,371,Thursday,Evening
+U1113,Bill Payment,9880,Monday,Afternoon
+U1125,Withdrawal,2265,Friday,Morning
+U1125,Transfer,6086,Monday,Morning
+U1040,Bill Payment,8019,Sunday,Evening
+U1097,Shopping,1584,Saturday,Evening
+U1059,Bill Payment,3115,Wednesday,
+U1177,Withdrawal,8141,Wednesday,Morning
+U1069,Transfer,1913,Monday,Morning
+U1013,Shopping,6919,Sunday,Morning
+U1105,Transfer,9386,Thursday,
+U1086,Deposit,1324,Wednesday,Evening
+U1014,Bill Payment,8482,Thursday,Evening
+U1170,Bill Payment,4499,Wednesday,Afternoon
+U1110,Transfer,6321,Sunday,Evening
+U1138,Deposit,9401,Friday,Morning
+U1124,Deposit,3909,Wednesday,
+U1100,Shopping,5124,Friday,Evening
+U1129,Withdrawal,2350,Tuesday,Evening
+U1104,Shopping,7481,Friday,Evening
+U1128,Transfer,8585,Friday,Morning
+U1049,Bill Payment,1264,Wednesday,Morning
+U1183,Deposit,8884,Wednesday,Night
+U1040,Bill Payment,1078,Wednesday,Evening
+U1129,Shopping,4740,Monday,Afternoon
+U1020,Withdrawal,640,Friday,
+U1136,Deposit,8280,Monday,Night
+U1107,Bill Payment,1555,Thursday,
+U1010,Deposit,2755,Sunday,Afternoon
+U1090,Bill Payment,6619,Thursday,Afternoon
+U1061,Transfer,9226,Tuesday,Evening
+U1047,Transfer,8671,Sunday,Night
+U1045,Shopping,9911,Friday,Evening
+U1144,Bill Payment,7050,Friday,Night
+U1171,Deposit,-178,Wednesday,Morning
+U1154,Withdrawal,8151,Friday,Morning
+U1187,Withdrawal,4970,Tuesday,Morning
+U1096,Transfer,9930,Sunday,Afternoon
+U1161,Bill Payment,7754,Wednesday,Evening
+U1073,Shopping,2191,Wednesday,Afternoon
+U1009,Withdrawal,5678,Wednesday,Night
+U1062,Deposit,1519,Monday,Morning
+U1144,Withdrawal,-124,Sunday,
+U1141,Shopping,8879,Wednesday,Morning
+U1125,Withdrawal,161,Friday,Evening
+U1165,Shopping,427,Thursday,Evening
+U1142,Shopping,8962,Sunday,Afternoon
+U1176,Bill Payment,-148,Thursday,Afternoon
+U1088,Bill Payment,2344,Saturday,Morning
+U1073,Deposit,7738,Monday,Afternoon
+U1064,Withdrawal,4834,Sunday,Morning
+U1175,Transfer,1800,Monday,Morning
+U1008,Withdrawal,6499,Friday,
+U1186,Withdrawal,2996,Friday,
+U1156,Transfer,298,Thursday,Night
+U1026,Withdrawal,644,Friday,Morning
+U1188,Transfer,167,Friday,Afternoon
+U1028,Transfer,1946,Sunday,Evening
+U1189,Deposit,4782,Tuesday,Afternoon
+U1038,Withdrawal,5316,Saturday,Morning
+U1095,Transfer,8696,Monday,Evening
+U1188,Bill Payment,9801,Monday,
+U1187,Deposit,6194,Wednesday,Afternoon
+U1182,Bill Payment,6611,Wednesday,Night
+U1084,Transfer,3781,Tuesday,Evening
+U1138,Bill Payment,6279,Saturday,Morning
+U1149,Deposit,7416,Wednesday,
+U1053,Shopping,3755,Tuesday,Afternoon
+U1044,Withdrawal,3367,Sunday,Afternoon
+U1056,Withdrawal,2712,Thursday,Morning
+U1044,Deposit,204,Monday,Morning
+U1036,Withdrawal,6100,Monday,
+U1024,Transfer,3687,Thursday,Afternoon
+U1024,Withdrawal,7209,Thursday,Morning
+U1015,Withdrawal,565,Wednesday,Evening
+U1147,Deposit,5567,Friday,Afternoon
+U1192,Deposit,8059,Sunday,Evening
+U1122,Withdrawal,3794,Sunday,Evening
+U1129,Shopping,1784,Sunday,Afternoon
+U1166,Bill Payment,436,Tuesday,Afternoon
+U1152,Shopping,5615,Sunday,Morning
+U1071,Deposit,425,Thursday,Evening
+U1108,Transfer,5355,Sunday,Morning
+U1166,Transfer,6525,Monday,Morning
+U1188,Shopping,4074,Tuesday,Morning
+U1167,Bill Payment,2271,Thursday,Morning
+U1077,Transfer,9387,Tuesday,Morning
+U1086,Deposit,8257,Sunday,Morning
+U1181,Deposit,6936,Thursday,Afternoon
+U1162,Bill Payment,1257,Wednesday,Evening
+U1057,Shopping,8097,Friday,Morning
+U1155,Transfer,2830,Wednesday,Morning
+U1001,Bill Payment,6239,Saturday,Morning
+U1065,Bill Payment,8605,Monday,Evening
+U1023,Transfer,6733,Wednesday,Evening
+U1162,Shopping,8829,Friday,
+U1178,Deposit,9968,Thursday,Morning
+U1054,Transfer,-52,Thursday,
+U1079,Bill Payment,3510,Monday,Evening
+U1182,Shopping,9643,Saturday,Afternoon
+U1126,Transfer,3167,Monday,Afternoon
+U1158,Shopping,7500,Monday,Evening
+U1001,Transfer,2537,Monday,Morning
+U1200,Withdrawal,9920,Friday,Morning
+U1009,Bill Payment,3128,Thursday,Evening
+U1152,Transfer,4916,Friday,Night
+U1182,Bill Payment,8511,Friday,Morning
+U1027,Bill Payment,21,Wednesday,Morning
+U1168,Deposit,7317,Tuesday,Morning
+U1028,Shopping,2798,Saturday,Night
+U1133,Deposit,9781,Tuesday,Evening
+U1116,Shopping,4901,Saturday,Night
+U1082,Transfer,5752,Sunday,Afternoon
+U1021,Shopping,56,Saturday,Evening
+U1199,Deposit,9887,Wednesday,Night
+U1028,Deposit,9817,Sunday,Afternoon
+U1183,Shopping,4645,Saturday,
+U1026,Shopping,8726,Saturday,Evening
+U1190,Withdrawal,5339,Monday,Morning
+U1091,Shopping,5279,Wednesday,Afternoon
+U1159,Deposit,8805,Tuesday,Afternoon
+U1085,Withdrawal,3365,Thursday,Afternoon
+U1161,Transfer,8660,Thursday,Morning
+U1033,Bill Payment,7342,Friday,
+U1133,Withdrawal,58,Friday,
+U1122,Bill Payment,6266,Tuesday,Morning
+U1064,Deposit,1978,Monday,Evening
+U1090,Bill Payment,1290,Sunday,Afternoon
+U1089,Bill Payment,9299,Saturday,Morning
+U1028,Withdrawal,2343,Saturday,Morning
+U1006,Withdrawal,7710,Tuesday,Afternoon
+U1117,Transfer,2856,Sunday,Evening
+U1050,Deposit,-172,Wednesday,Morning
+U1178,Withdrawal,6971,Friday,Evening
+U1140,Bill Payment,4654,Wednesday,Morning
+U1072,Transfer,6411,Saturday,Night
+U1114,Shopping,1863,Thursday,Evening
+U1075,Transfer,8341,Monday,Evening
+U1089,Shopping,6728,Thursday,Morning
+U1083,Transfer,7126,Wednesday,Morning
+U1050,Transfer,9765,Thursday,Afternoon
+U1016,Withdrawal,8398,Tuesday,Afternoon
+U1029,Withdrawal,4233,Friday,Morning
+U1042,Deposit,4463,Sunday,Evening
+U1107,Bill Payment,3988,Wednesday,Night
+U1117,Shopping,508,Sunday,Morning
+U1130,Withdrawal,1415,Friday,Afternoon
+U1116,Transfer,919,Monday,Morning
+U1132,Shopping,556,Tuesday,Afternoon
+U1048,Bill Payment,8995,Thursday,
+U1075,Bill Payment,4758,Friday,Afternoon
+U1057,Deposit,8737,Friday,Morning
+U1063,Transfer,8595,Saturday,Morning
+U1054,Withdrawal,8159,Sunday,Evening
+U1087,Bill Payment,5143,Monday,
+U1042,Shopping,5885,Thursday,Evening
+U1015,Bill Payment,6682,Monday,Morning
+U1150,Bill Payment,1212,Monday,Evening
+U1024,Shopping,2033,Thursday,Afternoon
+U1011,Shopping,7606,Thursday,Evening
+U1130,Deposit,8511,Wednesday,Afternoon
+U1183,Bill Payment,5463,Sunday,Afternoon
+U1039,Bill Payment,4985,Thursday,Evening
+U1047,Shopping,5829,Tuesday,
+U1127,Deposit,2685,Tuesday,Evening
+U1013,Deposit,3042,Tuesday,Morning
+U1134,Shopping,3314,Saturday,Afternoon
+U1181,Bill Payment,9127,Wednesday,Night
+U1114,Transfer,2266,Monday,
+U1104,Withdrawal,3764,Sunday,Afternoon
+U1035,Transfer,1938,Wednesday,Morning
+U1100,Transfer,8518,Sunday,Night
+U1187,Withdrawal,4288,Sunday,Afternoon
+U1096,Deposit,5132,Tuesday,
+U1103,Transfer,2646,Saturday,Morning
+U1096,Transfer,9415,Monday,Evening
+U1150,Deposit,889,Thursday,Morning
+U1144,Deposit,54,Thursday,Morning
+U1094,Withdrawal,2759,Friday,Morning
+U1137,Bill Payment,8813,Thursday,Morning
+U1076,Withdrawal,9028,Tuesday,Night
+U1186,Withdrawal,2308,Thursday,
+U1183,Bill Payment,3461,Friday,Evening
+U1074,Shopping,7217,Tuesday,Evening
+U1006,Transfer,9575,Saturday,
+U1112,Shopping,1568,Thursday,Evening
+U1172,Transfer,4775,Thursday,Afternoon
+U1082,Shopping,7212,Sunday,Night
+U1002,Shopping,3580,Thursday,Afternoon
+U1063,Deposit,4799,Thursday,
+U1047,Deposit,7813,Thursday,Afternoon
+U1047,Bill Payment,7434,Friday,Night
+U1194,Bill Payment,-450,Tuesday,Morning
+U1166,Transfer,-101,Tuesday,Evening
+U1074,Withdrawal,9772,Sunday,Afternoon
+U1116,Shopping,7310,Thursday,Morning
+U1032,Bill Payment,5448,Friday,
+U1004,Deposit,2283,Saturday,Evening
+U1128,Deposit,7134,Wednesday,
+U1181,Deposit,5103,Saturday,Afternoon
+U1182,Deposit,7566,Thursday,Morning
+U1184,Shopping,94,Saturday,Afternoon
+U1178,Withdrawal,4326,Tuesday,
+U1157,Shopping,6830,Sunday,Night
+U1142,Bill Payment,3959,Sunday,Morning
+U1012,Transfer,3358,Wednesday,Night
+U1127,Transfer,4915,Thursday,Evening
+U1133,Bill Payment,9264,Tuesday,Evening
+U1098,Withdrawal,6702,Monday,Night
+U1054,Bill Payment,4875,Monday,Morning
+U1139,Deposit,7360,Thursday,Evening
+U1063,Transfer,9132,Sunday,
+U1049,Bill Payment,601,Friday,Night
+U1012,Bill Payment,3924,Monday,Morning
+U1066,Bill Payment,3965,Monday,Morning
+U1182,Shopping,9560,Saturday,
+U1042,Withdrawal,5506,Thursday,
+U1090,Transfer,7760,Thursday,Evening
+U1169,Shopping,-120,Monday,Morning
+U1029,Bill Payment,3619,Wednesday,Night
+U1192,Transfer,5309,Tuesday,Evening
+U1117,Bill Payment,-477,Sunday,Morning
+U1030,Shopping,2186,Sunday,Afternoon
+U1086,Bill Payment,2869,Wednesday,Evening
+U1169,Withdrawal,8622,Wednesday,Evening
+U1086,Bill Payment,6228,Tuesday,
+U1171,Shopping,1856,Saturday,Evening
+U1133,Transfer,3246,Tuesday,
+U1080,Transfer,8534,Tuesday,Evening
+U1001,Deposit,7953,Tuesday,Night
+U1009,Bill Payment,8735,Wednesday,Morning
+U1107,Shopping,5861,Sunday,Night
+U1197,Deposit,9657,Wednesday,Morning
+U1147,Transfer,151,Monday,Afternoon
+U1184,Shopping,2793,Tuesday,Afternoon
+U1018,Deposit,4056,Friday,Afternoon
+U1022,Bill Payment,6178,Tuesday,Evening
+U1042,Transfer,6755,Tuesday,Morning
+U1045,Bill Payment,6261,Thursday,Night
+U1057,Shopping,8181,Tuesday,Morning
+U1146,Shopping,7122,Monday,Morning
+U1081,Withdrawal,2879,Saturday,Night
+U1051,Shopping,-73,Monday,Morning
+U1060,Transfer,9488,Thursday,Night
+U1026,Shopping,9008,Thursday,Morning
+U1195,Withdrawal,2369,Saturday,Morning
+U1002,Transfer,7843,Sunday,Afternoon
+U1002,Shopping,387,Friday,Morning
+U1063,Withdrawal,258,Saturday,Morning
+U1181,Withdrawal,9994,Friday,Afternoon
+U1044,Withdrawal,993,Thursday,Afternoon
+U1150,Deposit,5116,Friday,Night
+U1071,Transfer,6909,Friday,Afternoon
+U1107,Transfer,2463,Saturday,Evening
+U1125,Shopping,4772,Monday,Evening
+U1022,Transfer,7221,Tuesday,Night
+U1035,Withdrawal,494,Thursday,Evening
+U1012,Bill Payment,170,Thursday,Morning
+U1045,Bill Payment,4648,Friday,Evening
+U1093,Shopping,316,Thursday,Night
+U1195,Bill Payment,713,Wednesday,Morning
+U1078,Withdrawal,3925,Sunday,Morning
+U1030,Bill Payment,2677,Saturday,Night
+U1148,Bill Payment,6206,Wednesday,Morning
+U1034,Transfer,8706,Monday,Afternoon
+U1101,Transfer,7214,Thursday,Evening
+U1052,Withdrawal,4387,Wednesday,Evening
+U1053,Transfer,5336,Friday,
+U1020,Deposit,2655,Monday,Morning
+U1098,Shopping,6560,Saturday,Evening
+U1073,Transfer,7690,Tuesday,Morning
+U1080,Withdrawal,8642,Friday,Afternoon
+U1098,Bill Payment,6557,Tuesday,Morning
+U1056,Transfer,1518,Sunday,Night
+U1070,Transfer,2587,Friday,Afternoon
+U1107,Transfer,7964,Monday,Evening
+U1067,Deposit,2296,Wednesday,Afternoon
+U1158,Withdrawal,2502,Monday,
+U1069,Withdrawal,6034,Sunday,Evening
+U1182,Shopping,4838,Saturday,Morning
+U1040,Bill Payment,16,Monday,
+U1041,Transfer,2897,Friday,Afternoon
+U1176,Withdrawal,731,Wednesday,Night
+U1119,Withdrawal,7728,Friday,Evening
+U1011,Deposit,899,Thursday,Evening
+U1179,Withdrawal,9646,Sunday,Night
+U1048,Deposit,1661,Thursday,Morning
+U1099,Deposit,626,Wednesday,Afternoon
+U1048,Transfer,813,Friday,Evening
+U1037,Shopping,6289,Sunday,Morning
+U1156,Withdrawal,3612,Sunday,Morning
+U1155,Shopping,3387,Monday,Night
+U1040,Transfer,1585,Friday,
+U1091,Transfer,2662,Wednesday,Morning
+U1152,Shopping,398,Sunday,Evening
+U1184,Deposit,4962,Wednesday,Morning
+U1140,Bill Payment,2466,Wednesday,Morning
+U1166,Withdrawal,2913,Friday,Afternoon
+U1149,Shopping,9819,Saturday,Morning
+U1188,Deposit,6403,Thursday,
+U1098,Deposit,7983,Monday,Afternoon
+U1034,Withdrawal,5728,Tuesday,Afternoon
+U1048,Withdrawal,8917,Sunday,Night
+U1068,Shopping,-155,Wednesday,Morning
+U1140,Deposit,3321,Tuesday,Evening
+U1081,Transfer,2130,Sunday,Night
+U1113,Withdrawal,4815,Saturday,Afternoon
+U1132,Transfer,3921,Saturday,Morning
+U1096,Deposit,2789,Monday,Morning
+U1074,Deposit,1290,Sunday,Afternoon
+U1087,Bill Payment,8716,Friday,Evening
+U1185,Bill Payment,5624,Sunday,Afternoon
+U1164,Bill Payment,2062,Sunday,Evening
+U1035,Deposit,1687,Tuesday,Evening
+U1052,Deposit,2839,Thursday,Evening
+U1057,Transfer,6996,Thursday,Night
+U1063,Bill Payment,2013,Saturday,Night
+U1172,Shopping,2923,Thursday,Afternoon
+U1137,Bill Payment,1076,Monday,Night
+U1045,Bill Payment,1104,Monday,Afternoon
+U1162,Shopping,6725,Monday,Night
+U1056,Deposit,7058,Thursday,
+U1166,Bill Payment,6634,Friday,Night
+U1163,Shopping,5558,Tuesday,Afternoon
+U1077,Transfer,7756,Tuesday,Afternoon
+U1174,Transfer,3586,Tuesday,Morning
+U1018,Bill Payment,285,Thursday,Morning
+U1193,Shopping,5522,Saturday,Evening
+U1030,Transfer,6321,Sunday,Evening
+U1187,Withdrawal,4045,Tuesday,Afternoon
+U1087,Transfer,6743,Wednesday,Afternoon
+U1101,Withdrawal,3385,Saturday,Evening
+U1057,Transfer,3204,Sunday,Night
+U1154,Shopping,5237,Tuesday,Evening
+U1115,Transfer,123,Sunday,Evening
+U1198,Deposit,4717,Thursday,Night
+U1189,Shopping,1467,Saturday,Afternoon
+U1019,Bill Payment,9031,Sunday,Morning
+U1115,Bill Payment,7474,Sunday,Evening
+U1065,Shopping,1125,Friday,Afternoon
+U1016,Withdrawal,2069,Thursday,Night
+U1163,Deposit,6082,Saturday,Morning
+U1103,Bill Payment,7662,Monday,Morning
+U1067,Withdrawal,1500,Tuesday,Evening
+U1162,Withdrawal,-221,Saturday,Afternoon
+U1084,Transfer,4993,Wednesday,Morning
+U1178,Withdrawal,9834,Monday,Night
+U1057,Deposit,9030,Tuesday,Afternoon
+U1167,Deposit,2980,Sunday,Afternoon
+U1187,Deposit,3386,Thursday,Afternoon
+U1001,Bill Payment,6321,Wednesday,Afternoon
+U1181,Deposit,4790,Thursday,Afternoon
+U1077,Transfer,6614,Tuesday,Morning
+U1091,Shopping,2673,Saturday,
+U1199,Transfer,3476,Saturday,Afternoon
+U1045,Shopping,-129,Friday,Afternoon
+U1162,Withdrawal,8932,Monday,Evening
+U1169,Transfer,6465,Saturday,Morning
+U1106,Shopping,6678,Saturday,Evening
+U1082,Deposit,601,Wednesday,Evening
+U1045,Transfer,9020,Tuesday,Evening
+U1052,Withdrawal,7956,Monday,
+U1014,Transfer,7603,Tuesday,Evening
+U1145,Shopping,7189,Saturday,
+U1005,Deposit,4928,Monday,Evening
+U1050,Shopping,3204,Friday,Evening
+U1147,Bill Payment,343,Sunday,
+U1118,Bill Payment,8605,Sunday,Evening
+U1005,Withdrawal,6306,Saturday,
+U1192,Transfer,5929,Thursday,Night
+U1067,Withdrawal,3401,Saturday,
+U1128,Transfer,929,Friday,Evening
+U1120,Deposit,9560,Sunday,Morning
+U1183,Deposit,4972,Thursday,Night
+U1091,Shopping,1226,Monday,Evening
+U1082,Shopping,3113,Saturday,Evening
+U1087,Withdrawal,7247,Friday,Afternoon
+U1020,Deposit,737,Saturday,Morning
+U1064,Bill Payment,7276,Saturday,Evening
+U1195,Bill Payment,962,Wednesday,Afternoon
+U1107,Transfer,7706,Monday,Evening
+U1120,Deposit,2069,Saturday,Night
+U1127,Bill Payment,9637,Tuesday,Night
+U1077,Withdrawal,2497,Saturday,Night
+U1139,Bill Payment,2931,Monday,Morning
+U1080,Shopping,5987,Saturday,Afternoon
+U1193,Transfer,6825,Friday,Afternoon
+U1148,Withdrawal,9333,Sunday,Afternoon
+U1104,Shopping,4963,Tuesday,Afternoon
+U1079,Withdrawal,-187,Tuesday,Morning
+U1121,Bill Payment,1762,Saturday,
+U1009,Withdrawal,-226,Sunday,Morning
+U1102,Withdrawal,1624,Wednesday,Evening
+U1163,Transfer,1934,Tuesday,Evening
+U1113,Deposit,7357,Friday,
+U1136,Withdrawal,4822,Thursday,Evening
+U1172,Deposit,3088,Friday,Night
+U1043,Shopping,8512,Thursday,Afternoon
+U1063,Withdrawal,5197,Tuesday,Afternoon
+U1052,Bill Payment,995,Tuesday,Evening
+U1045,Withdrawal,6616,Tuesday,Night
+U1010,Shopping,2056,Friday,Morning
+U1088,Deposit,115,Thursday,Evening
+U1046,Shopping,8253,Tuesday,
+U1056,Deposit,3400,Sunday,Morning
+U1171,Deposit,7042,Saturday,Night
+U1009,Shopping,6654,Saturday,
+U1095,Bill Payment,705,Wednesday,Night
+U1152,Withdrawal,7640,Tuesday,Night
+U1166,Bill Payment,-436,Monday,Night
+U1002,Shopping,689,Sunday,Night
+U1190,Deposit,8743,Wednesday,Evening
+U1009,Withdrawal,2776,Friday,Evening
+U1014,Bill Payment,4790,Monday,Afternoon
+U1126,Withdrawal,-411,Friday,Evening
+U1114,Bill Payment,3042,Saturday,Morning
+U1124,Shopping,233,Tuesday,Night
+U1175,Withdrawal,6622,Sunday,
+U1118,Withdrawal,3296,Tuesday,Morning
+U1041,Withdrawal,1498,Saturday,Afternoon
+U1177,Deposit,107,Sunday,Morning
+U1109,Transfer,5088,Monday,Morning
+U1116,Transfer,4971,Sunday,Night
+U1062,Shopping,-136,Tuesday,Afternoon
+U1104,Bill Payment,-222,Tuesday,Evening
+U1173,Bill Payment,-492,Tuesday,
+U1058,Transfer,7400,Saturday,Evening
+U1045,Transfer,1153,Saturday,Evening
+U1009,Deposit,3135,Tuesday,Night
+U1094,Withdrawal,6169,Saturday,Afternoon
+U1122,Deposit,4337,Saturday,Morning
+U1172,Transfer,-430,Wednesday,Afternoon
+U1085,Bill Payment,9890,Monday,Night
+U1172,Deposit,-165,Friday,Evening
+U1080,Transfer,1961,Thursday,
+U1035,Shopping,4865,Sunday,Evening
+U1180,Transfer,3962,Saturday,Evening
+U1032,Deposit,3055,Friday,Evening
+U1137,Bill Payment,9415,Monday,
+U1067,Shopping,9546,Friday,Afternoon
+U1001,Withdrawal,2522,Thursday,Afternoon
+U1129,Transfer,3778,Wednesday,Evening
+U1191,Bill Payment,5930,Wednesday,Afternoon
+U1143,Shopping,577,Tuesday,
+U1111,Bill Payment,-140,Sunday,Evening
+U1136,Deposit,2948,Wednesday,Evening
+U1103,Withdrawal,2205,Monday,Night
+U1037,Transfer,6035,Sunday,Afternoon
+U1009,Bill Payment,7058,Tuesday,Evening
+U1090,Withdrawal,5929,Friday,Morning
+U1019,Bill Payment,801,Wednesday,Afternoon
+U1199,Deposit,5346,Wednesday,Afternoon
+U1124,Bill Payment,8114,Friday,Morning
+U1041,Deposit,9789,Saturday,Night
+U1200,Transfer,6877,Thursday,Morning
+U1197,Shopping,7592,Wednesday,Morning
+U1012,Bill Payment,4818,Monday,Morning
+U1021,Deposit,9960,Friday,Afternoon
+U1053,Deposit,2413,Monday,Morning
+U1048,Deposit,2680,Saturday,Morning
+U1087,Shopping,2683,Friday,Night
+U1196,Bill Payment,6086,Saturday,
+U1088,Bill Payment,2224,Friday,Morning
+U1009,Withdrawal,1798,Tuesday,Night
+U1020,Shopping,9269,Monday,Evening
+U1028,Bill Payment,2784,Saturday,Morning
+U1092,Deposit,7247,Saturday,Morning
+U1041,Withdrawal,5675,Friday,Afternoon
+U1003,Deposit,-385,Saturday,Morning
+U1035,Shopping,6866,Wednesday,Morning
+U1034,Shopping,2755,Thursday,Morning
+U1159,Transfer,357,Saturday,Morning
+U1023,Transfer,7296,Friday,Afternoon
+U1089,Shopping,2347,Sunday,Night
+U1002,Withdrawal,8769,Tuesday,Afternoon
+U1053,Shopping,2548,Saturday,Night
+U1155,Deposit,8212,Friday,Morning
+U1147,Bill Payment,9605,Saturday,Afternoon
+U1167,Deposit,8150,Wednesday,Morning
+U1093,Deposit,5496,Saturday,Evening
+U1176,Withdrawal,4755,Tuesday,Afternoon
+U1187,Bill Payment,4184,Sunday,Morning
+U1139,Deposit,3573,Monday,Afternoon
+U1144,Withdrawal,6636,Wednesday,Morning
+U1173,Transfer,-140,Thursday,Evening
+U1145,Transfer,3867,Sunday,Night
+U1138,Transfer,666,Friday,
+U1072,Deposit,2546,Tuesday,Afternoon
+U1061,Bill Payment,6167,Wednesday,Morning
+U1069,Transfer,9867,Monday,Night
+U1073,Shopping,855,Friday,Night
+U1069,Transfer,2881,Saturday,Afternoon
+U1038,Shopping,3172,Thursday,
+U1089,Shopping,2169,Monday,Afternoon
+U1166,Deposit,1165,Tuesday,Evening
+U1184,Transfer,4236,Sunday,Evening
+U1179,Shopping,2797,Saturday,Evening
+U1108,Withdrawal,1372,Monday,Morning
+U1013,Withdrawal,1655,Sunday,Evening
+U1059,Withdrawal,8144,Tuesday,Afternoon
+U1184,Deposit,6069,Thursday,Afternoon
+U1086,Transfer,2302,Thursday,Evening
+U1140,Deposit,2817,Thursday,
+U1118,Shopping,2099,Sunday,Evening
+U1138,Shopping,3821,Sunday,
+U1029,Withdrawal,604,Monday,Afternoon
+U1139,Shopping,2029,Thursday,Morning
+U1185,Withdrawal,4518,Saturday,
+U1196,Withdrawal,3162,Monday,Morning
+U1012,Transfer,-339,Saturday,Afternoon
+U1014,Shopping,1628,Monday,Afternoon
+U1166,Shopping,6391,Thursday,Afternoon
+U1196,Transfer,8459,Sunday,Afternoon
+U1120,Transfer,1958,Monday,Evening
+U1121,Withdrawal,7939,Sunday,Night
+U1042,Transfer,2507,Saturday,Morning
+U1128,Bill Payment,6093,Friday,
+U1200,Bill Payment,7242,Monday,Evening
+U1112,Shopping,9991,Friday,Evening
+U1103,Withdrawal,7073,Friday,Afternoon
+U1002,Transfer,-344,Thursday,Afternoon
+U1188,Bill Payment,3011,Monday,Evening
+U1067,Bill Payment,3679,Saturday,Morning
+U1056,Shopping,4606,Monday,Evening
+U1098,Shopping,2013,Saturday,Evening
+U1199,Withdrawal,-481,Thursday,Morning
+U1063,Transfer,4982,Monday,Afternoon
+U1186,Transfer,1829,Wednesday,Night
+U1106,Bill Payment,2080,Thursday,Evening
+U1041,Transfer,7166,Tuesday,
+U1152,Bill Payment,6162,Sunday,Afternoon
+U1155,Withdrawal,4021,Wednesday,Evening
+U1059,Shopping,8916,Saturday,Afternoon
+U1010,Bill Payment,8863,Sunday,Night
+U1002,Deposit,3187,Saturday,Evening
+U1199,Transfer,4781,Wednesday,Morning
+U1028,Bill Payment,4020,Saturday,Morning
+U1081,Bill Payment,3854,Wednesday,Evening
+U1024,Deposit,3659,Thursday,Night
+U1157,Shopping,1929,Friday,
+U1138,Deposit,415,Saturday,Morning
+U1011,Withdrawal,1943,Wednesday,Afternoon
+U1059,Shopping,913,Monday,Morning
+U1114,Deposit,538,Tuesday,Evening
+U1074,Withdrawal,-489,Friday,Morning
+U1123,Transfer,8800,Wednesday,Afternoon
+U1139,Deposit,8236,Thursday,Evening
+U1056,Deposit,9832,Wednesday,Night
+U1004,Withdrawal,9006,Wednesday,
+U1089,Withdrawal,2570,Wednesday,Night
+U1018,Bill Payment,8438,Monday,
+U1178,Deposit,4855,Monday,Afternoon
+U1112,Shopping,8342,Saturday,
+U1198,Bill Payment,9838,Sunday,Afternoon
+U1131,Deposit,7200,Sunday,
+U1154,Bill Payment,7240,Wednesday,Afternoon
+U1185,Shopping,8003,Thursday,
+U1135,Bill Payment,-46,Thursday,Morning
+U1140,Withdrawal,6077,Monday,Night
+U1012,Deposit,8349,Saturday,Morning
+U1163,Bill Payment,3361,Wednesday,Afternoon
+U1144,Withdrawal,165,Monday,Morning
+U1092,Bill Payment,6865,Friday,
+U1088,Withdrawal,6633,Friday,Morning
+U1088,Bill Payment,6846,Sunday,Evening
+U1044,Transfer,9,Monday,Morning
+U1129,Shopping,105,Friday,Evening
+U1018,Bill Payment,2105,Monday,Morning
+U1055,Bill Payment,3448,Friday,Afternoon
+U1142,Bill Payment,2678,Wednesday,Afternoon
+U1089,Transfer,2277,Friday,Afternoon
+U1176,Deposit,2684,Saturday,Afternoon
+U1128,Withdrawal,2857,Wednesday,Afternoon
+U1093,Deposit,5209,Saturday,Morning
+U1006,Deposit,5656,Monday,Evening
+U1188,Shopping,6643,Saturday,Afternoon
+U1075,Shopping,6382,Monday,Morning
+U1079,Deposit,4876,Monday,Night
+U1095,Withdrawal,6146,Wednesday,Afternoon
+U1064,Transfer,683,Saturday,
+U1026,Deposit,2937,Saturday,Evening
+U1152,Shopping,988,Sunday,Afternoon
+U1070,Deposit,8686,Tuesday,Evening
+U1163,Deposit,9898,Sunday,Evening
+U1027,Deposit,5932,Thursday,Morning
+U1116,Transfer,344,Sunday,Evening
+U1049,Deposit,6675,Sunday,Afternoon
+U1022,Bill Payment,7688,Saturday,Evening
+U1006,Bill Payment,7677,Sunday,Night
+U1166,Deposit,6555,Wednesday,Night
+U1028,Deposit,4554,Monday,Morning
+U1162,Transfer,9770,Sunday,Afternoon
+U1001,Withdrawal,6963,Thursday,Evening
+U1175,Transfer,5185,Monday,Night
+U1153,Shopping,620,Tuesday,Evening
+U1130,Withdrawal,-456,Wednesday,Morning
+U1028,Withdrawal,9917,Thursday,Afternoon
+U1050,Bill Payment,7102,Friday,Night
+U1099,Bill Payment,9161,Wednesday,Evening
+U1137,Transfer,4100,Tuesday,Afternoon
+U1023,Withdrawal,4519,Sunday,Evening
+U1023,Shopping,8510,Thursday,Morning
+U1102,Withdrawal,2715,Tuesday,Afternoon
+U1200,Transfer,3612,Sunday,Night
+U1175,Withdrawal,-440,Wednesday,Morning
+U1054,Transfer,8896,Saturday,Night
+U1073,Shopping,6243,Thursday,Morning
+U1043,Shopping,5680,Wednesday,Evening
+U1010,Bill Payment,6909,Thursday,Morning
+U1142,Bill Payment,8251,Saturday,
+U1156,Bill Payment,1328,Monday,Afternoon
+U1163,Deposit,-360,Saturday,Afternoon
+U1113,Transfer,6307,Saturday,Evening
+U1176,Transfer,349,Tuesday,
+U1067,Transfer,-14,Thursday,Evening
+U1117,Transfer,5465,Saturday,Night
+U1014,Withdrawal,1983,Sunday,Afternoon
+U1054,Deposit,3119,Friday,Night
+U1094,Withdrawal,6963,Sunday,Evening
+U1086,Deposit,4064,Monday,Morning
+U1026,Bill Payment,2925,Tuesday,Evening
+U1013,Bill Payment,7883,Tuesday,Night
+U1108,Shopping,3729,Monday,Morning
+U1109,Withdrawal,425,Saturday,Evening
+U1083,Bill Payment,7674,Saturday,Morning
+U1022,Bill Payment,9770,Thursday,
+U1028,Withdrawal,8873,Sunday,Night
+U1064,Withdrawal,4375,Saturday,Evening
+U1082,Withdrawal,-469,Wednesday,Afternoon
+U1007,Shopping,4466,Sunday,Afternoon
+U1130,Transfer,1510,Friday,Night
+U1034,Deposit,660,Wednesday,Afternoon
+U1110,Shopping,4020,Thursday,Morning
+U1058,Bill Payment,6108,Monday,Evening
+U1143,Bill Payment,7488,Sunday,Morning
+U1167,Deposit,654,Friday,Morning
+U1061,Deposit,4688,Thursday,Morning
+U1143,Deposit,3061,Tuesday,Night
+U1050,Shopping,6313,Friday,
+U1085,Transfer,8252,Tuesday,Night
+U1190,Deposit,2413,Monday,Morning
+U1029,Withdrawal,1867,Monday,Evening
+U1090,Bill Payment,4893,Thursday,Evening
+U1036,Shopping,9391,Monday,Night
+U1160,Bill Payment,7723,Tuesday,Morning
+U1017,Transfer,8235,Wednesday,Afternoon
+U1010,Shopping,2774,Thursday,Night
+U1029,Withdrawal,865,Thursday,
+U1024,Transfer,5952,Thursday,Evening
+U1056,Transfer,7770,Thursday,Morning
+U1142,Bill Payment,7771,Tuesday,Morning
+U1198,Bill Payment,8763,Saturday,Evening
+U1139,Bill Payment,7665,Saturday,Night
+U1189,Shopping,7973,Monday,Evening
+U1047,Transfer,2772,Friday,Morning
+U1058,Transfer,4016,Saturday,Evening
+U1120,Bill Payment,1717,Thursday,Morning
+U1038,Deposit,5480,Tuesday,Morning
+U1121,Shopping,-185,Saturday,Afternoon
+U1116,Deposit,2323,Tuesday,Evening
+U1050,Deposit,5219,Monday,Night
+U1056,Bill Payment,6424,Sunday,Evening
+U1143,Shopping,3333,Sunday,Night
+U1009,Withdrawal,233,Monday,Night
+U1070,Shopping,5662,Wednesday,Afternoon
+U1170,Withdrawal,3416,Sunday,
+U1169,Transfer,6912,Thursday,Morning
+U1096,Withdrawal,7921,Wednesday,Morning
+U1061,Shopping,6017,Friday,
+U1009,Bill Payment,4556,Wednesday,Afternoon
+U1114,Transfer,5606,Wednesday,Afternoon
+U1070,Transfer,7602,Friday,Afternoon
+U1171,Deposit,8068,Sunday,Afternoon
+U1161,Transfer,4021,Thursday,Evening
+U1191,Withdrawal,2570,Saturday,Night
+U1134,Bill Payment,-151,Tuesday,Morning
+U1045,Withdrawal,2868,Saturday,Night
+U1043,Withdrawal,9486,Saturday,Morning
+U1116,Withdrawal,8399,Tuesday,Afternoon
+U1062,Deposit,5647,Sunday,Morning
+U1187,Transfer,3131,Wednesday,Evening
+U1124,Transfer,4750,Thursday,Morning
+U1110,Deposit,8675,Friday,Night
+U1090,Transfer,2497,Monday,Afternoon
+U1158,Deposit,8359,Saturday,Evening
+U1052,Deposit,5856,Saturday,
+U1058,Bill Payment,79,Wednesday,Afternoon
+U1093,Deposit,2970,Sunday,Evening
+U1176,Deposit,332,Sunday,Evening
+U1101,Deposit,-402,Saturday,Afternoon
+U1001,Deposit,9868,Sunday,Evening
+U1113,Bill Payment,4958,Tuesday,Morning
+U1090,Bill Payment,3233,Sunday,Evening
+U1126,Transfer,7196,Monday,Night
+U1004,Bill Payment,8513,Thursday,Morning
+U1116,Deposit,1446,Wednesday,Afternoon
+U1156,Bill Payment,6271,Thursday,Night
+U1029,Withdrawal,2273,Thursday,Evening
+U1142,Transfer,5187,Thursday,Evening
+U1011,Bill Payment,6730,Saturday,Night
+U1054,Shopping,7464,Thursday,Afternoon
+U1149,Transfer,2279,Wednesday,Night
+U1025,Withdrawal,5200,Friday,Afternoon
+U1117,Bill Payment,4806,Tuesday,Morning
+U1101,Transfer,1178,Tuesday,Night
+U1148,Shopping,6654,Thursday,Evening
+U1120,Deposit,3412,Saturday,Evening
+U1180,Withdrawal,-17,Monday,Evening
+U1197,Shopping,9005,Saturday,Night
+U1161,Withdrawal,5935,Sunday,Evening
+U1081,Withdrawal,3623,Saturday,Afternoon
+U1171,Shopping,5487,Sunday,Morning
+U1028,Transfer,9385,Thursday,Afternoon
+U1105,Withdrawal,5370,Sunday,Afternoon
+U1152,Bill Payment,9869,Saturday,Afternoon
+U1072,Bill Payment,9484,Monday,Afternoon
+U1171,Withdrawal,3961,Tuesday,Morning
+U1062,Deposit,8229,Monday,
+U1173,Withdrawal,-76,Monday,Night
+U1070,Deposit,3366,Thursday,Morning
+U1015,Withdrawal,3077,Thursday,Night
+U1136,Bill Payment,-427,Wednesday,Morning
+U1106,Withdrawal,2171,Friday,Afternoon
+U1067,Shopping,6970,Tuesday,Afternoon
+U1098,Deposit,6899,Wednesday,Afternoon
+U1051,Shopping,6695,Monday,Afternoon
+U1191,Withdrawal,67,Monday,Morning
+U1050,Transfer,9825,Monday,Afternoon
+U1046,Bill Payment,2619,Friday,Evening
+U1167,Shopping,3132,Sunday,Afternoon
+U1024,Transfer,5186,Thursday,Evening
+U1037,Bill Payment,9979,Monday,Night
+U1066,Withdrawal,6335,Wednesday,Night
+U1103,Bill Payment,3781,Tuesday,Afternoon
+U1030,Transfer,2395,Wednesday,Evening
+U1149,Transfer,5076,Thursday,Night
+U1118,Shopping,6319,Wednesday,Evening
+U1106,Transfer,8456,Thursday,Morning
+U1046,Withdrawal,5135,Saturday,Afternoon
+U1098,Withdrawal,-422,Thursday,Night
+U1057,Shopping,1747,Sunday,
+U1023,Withdrawal,2129,Sunday,Morning
+U1006,Shopping,623,Saturday,Afternoon
+U1025,Withdrawal,7503,Sunday,
+U1050,Withdrawal,797,Wednesday,Afternoon
+U1117,Shopping,673,Friday,Afternoon
+U1050,Transfer,9102,Monday,Evening
+U1066,Transfer,117,Sunday,Evening
+U1132,Bill Payment,7544,Sunday,
+U1014,Transfer,4917,Saturday,Night
+U1095,Deposit,3020,Saturday,Night
+U1122,Shopping,8972,Friday,Night
+U1041,Transfer,7290,Tuesday,Afternoon
+U1139,Shopping,7832,Monday,Evening
+U1060,Shopping,8920,Tuesday,Morning
+U1035,Withdrawal,5411,Friday,Night
+U1043,Shopping,3056,Saturday,Afternoon
+U1010,Transfer,9718,Friday,Evening
+U1052,Withdrawal,8861,Saturday,Morning
+U1196,Bill Payment,3779,Saturday,Afternoon
+U1049,Shopping,4407,Wednesday,Morning
+U1060,Withdrawal,7801,Tuesday,Morning
+U1158,Shopping,7139,Sunday,Night
+U1178,Bill Payment,1511,Monday,Evening
+U1013,Deposit,4855,Saturday,Morning
+U1071,Bill Payment,2222,Monday,Evening
+U1041,Shopping,-439,Friday,Morning
+U1026,Bill Payment,378,Thursday,Night
+U1083,Bill Payment,9618,Thursday,Evening
+U1119,Withdrawal,3242,Monday,Evening
+U1020,Bill Payment,4231,Wednesday,Evening
+U1042,Deposit,1791,Tuesday,Afternoon
+U1128,Bill Payment,2897,Thursday,Afternoon
+U1188,Bill Payment,5633,Tuesday,Afternoon
+U1067,Withdrawal,5971,Thursday,Afternoon
+U1003,Deposit,3692,Monday,Night
+U1128,Deposit,5091,Thursday,Afternoon
+U1071,Withdrawal,2057,Saturday,Afternoon
+U1020,Bill Payment,9201,Monday,Evening
+U1104,Withdrawal,1648,Monday,Night
+U1193,Deposit,5206,Sunday,Night
+U1155,Bill Payment,7518,Monday,Morning
+U1157,Deposit,544,Saturday,Afternoon
+U1031,Deposit,9023,Tuesday,Night
+U1061,Deposit,3200,Tuesday,Afternoon
+U1018,Bill Payment,9057,Friday,Night
+U1192,Deposit,6657,Monday,Morning
+U1071,Withdrawal,4275,Saturday,Afternoon
+U1142,Withdrawal,5135,Saturday,Evening
+U1036,Deposit,7474,Friday,Afternoon
+U1041,Shopping,7613,Thursday,Afternoon
+U1199,Transfer,7579,Thursday,Night
+U1096,Deposit,1958,Friday,Morning
+U1027,Deposit,6326,Monday,Night
+U1160,Bill Payment,3469,Saturday,Night
+U1102,Bill Payment,6208,Saturday,Morning
+U1011,Shopping,7311,Tuesday,Evening
+U1064,Withdrawal,6156,Friday,Night
+U1119,Transfer,4336,Friday,Afternoon
+U1190,Transfer,6458,Thursday,Evening
+U1104,Bill Payment,4990,Thursday,Afternoon
+U1166,Withdrawal,1072,Monday,Afternoon
+U1007,Deposit,1545,Thursday,Afternoon
+U1170,Transfer,3155,Sunday,Morning
+U1092,Bill Payment,6535,Tuesday,Afternoon
+U1026,Deposit,4742,Wednesday,Evening
+U1085,Bill Payment,390,Tuesday,Evening
+U1033,Transfer,4526,Friday,Afternoon
+U1153,Deposit,8933,Saturday,Evening
+U1035,Transfer,5880,Sunday,Morning
+U1041,Withdrawal,7020,Sunday,
+U1145,Deposit,2484,Friday,Afternoon
+U1085,Bill Payment,1547,Monday,Evening
+U1002,Shopping,2226,Thursday,Morning
+U1085,Withdrawal,8049,Tuesday,Evening
+U1152,Shopping,4098,Tuesday,Evening
+U1146,Transfer,7734,Tuesday,Evening
+U1018,Transfer,4045,Thursday,
+U1057,Withdrawal,9512,Friday,Morning
+U1144,Deposit,646,Monday,Night
+U1153,Shopping,-36,Tuesday,Afternoon
+U1026,Transfer,3818,Wednesday,Evening
+U1033,Deposit,1098,Saturday,Night
+U1039,Bill Payment,2523,Wednesday,Afternoon
+U1046,Deposit,6068,Tuesday,Evening
+U1131,Transfer,8750,Thursday,Morning
+U1149,Transfer,6586,Wednesday,Evening
+U1150,Shopping,1074,Tuesday,Afternoon
+U1090,Shopping,3430,Saturday,
+U1159,Deposit,8835,Thursday,Afternoon
+U1057,Withdrawal,5832,Sunday,Morning
+U1055,Withdrawal,6513,Tuesday,
+U1002,Withdrawal,820,Thursday,Morning
+U1134,Shopping,7345,Tuesday,Morning
+U1145,Bill Payment,6606,Monday,Night
+U1139,Withdrawal,9162,Tuesday,Afternoon
+U1089,Deposit,6089,Saturday,
+U1059,Shopping,7495,Saturday,Morning
+U1021,Transfer,501,Tuesday,Afternoon
+U1107,Bill Payment,9783,Friday,Evening
+U1191,Bill Payment,6364,Wednesday,Night
+U1025,Transfer,1947,Friday,Afternoon
+U1057,Withdrawal,3902,Thursday,Morning
+U1037,Shopping,3395,Sunday,Evening
+U1023,Bill Payment,3807,Wednesday,Morning
+U1020,Bill Payment,7378,Friday,Afternoon
+U1035,Deposit,1066,Sunday,Morning
+U1187,Shopping,9489,Friday,Afternoon
+U1097,Bill Payment,5499,Saturday,Evening
+U1080,Deposit,9812,Friday,Night
+U1131,Deposit,4930,Thursday,Evening
+U1047,Deposit,9578,Friday,Morning
+U1079,Transfer,3695,Monday,Morning
+U1138,Shopping,8165,Monday,Afternoon
+U1199,Deposit,9982,Saturday,
+U1193,Shopping,3503,Friday,Evening
+U1133,Bill Payment,5590,Wednesday,Evening
+U1108,Bill Payment,5009,Monday,Evening
+U1026,Withdrawal,7348,Sunday,Morning
+U1174,Deposit,9351,Saturday,Evening
+U1027,Bill Payment,6374,Monday,Afternoon
+U1086,Bill Payment,6097,Wednesday,Night
+U1071,Shopping,3366,Tuesday,Morning
+U1080,Shopping,268,Sunday,Evening
+U1029,Shopping,8633,Monday,Evening
+U1127,Transfer,9555,Friday,Night
+U1063,Withdrawal,7451,Monday,Night
+U1070,Shopping,3370,Wednesday,Morning
+U1107,Bill Payment,676,Thursday,
+U1079,Bill Payment,8090,Saturday,Evening
+U1125,Bill Payment,9459,Tuesday,Night
+U1054,Withdrawal,8301,Sunday,Night
+U1064,Deposit,-173,Sunday,Afternoon
+U1069,Transfer,41,Friday,Morning
+U1130,Bill Payment,2225,Tuesday,Evening
+U1146,Deposit,2997,Tuesday,Evening
+U1031,Shopping,261,Saturday,Morning
+U1099,Transfer,-302,Sunday,Evening
+U1044,Withdrawal,9422,Friday,Afternoon
+U1143,Transfer,8729,Tuesday,Morning
+U1131,Deposit,8962,Saturday,Afternoon
+U1158,Bill Payment,2851,Thursday,Evening
+U1021,Transfer,373,Wednesday,Evening
+U1002,Deposit,6819,Tuesday,Afternoon
+U1131,Bill Payment,3434,Monday,Afternoon
+U1163,Transfer,3057,Saturday,Evening
+U1002,Transfer,4036,Friday,Afternoon
+U1058,Shopping,8340,Wednesday,Evening
+U1145,Deposit,702,Saturday,Evening
+U1191,Deposit,4268,Sunday,Morning
+U1046,Bill Payment,9593,Sunday,Morning
+U1116,Withdrawal,813,Wednesday,Morning
+U1082,Deposit,1419,Monday,Morning
+U1145,Shopping,1767,Saturday,Afternoon
+U1152,Bill Payment,9961,Wednesday,Afternoon
+U1135,Deposit,8822,Sunday,Morning
+U1125,Deposit,4457,Friday,Morning
+U1121,Transfer,5326,Wednesday,Evening
+U1011,Deposit,2579,Tuesday,Evening
+U1151,Shopping,7948,Thursday,Afternoon
+U1007,Shopping,8569,Friday,Night
+U1020,Shopping,3132,Saturday,Morning
+U1161,Transfer,-397,Friday,Evening
+U1158,Shopping,7578,Wednesday,
+U1005,Withdrawal,7550,Monday,Evening
+U1200,Withdrawal,7000,Thursday,Evening
+U1147,Withdrawal,9929,Wednesday,Afternoon
+U1043,Bill Payment,6618,Friday,Afternoon
+U1068,Shopping,6515,Wednesday,Morning
+U1069,Transfer,-332,Monday,Afternoon
+U1050,Transfer,434,Monday,Afternoon
+U1133,Shopping,1576,Wednesday,
+U1033,Shopping,4331,Saturday,Evening
+U1107,Shopping,280,Thursday,
+U1049,Withdrawal,1857,Monday,Afternoon
+U1198,Transfer,5786,Thursday,Night
+U1122,Bill Payment,3089,Friday,Morning
+U1123,Bill Payment,161,Sunday,
+U1083,Shopping,912,Sunday,Afternoon
+U1028,Shopping,1227,Sunday,Morning
+U1018,Shopping,3239,Sunday,Afternoon
+U1197,Withdrawal,2664,Wednesday,Evening
+U1033,Transfer,8849,Thursday,Night
+U1180,Shopping,-124,Tuesday,Evening
+U1049,Deposit,7444,Sunday,Evening
+U1104,Withdrawal,725,Saturday,
+U1134,Shopping,6430,Friday,
+U1153,Transfer,6060,Wednesday,Morning
+U1198,Shopping,1152,Thursday,Night
+U1161,Bill Payment,5649,Friday,Evening
+U1084,Withdrawal,343,Monday,Night
+U1195,Shopping,330,Tuesday,Evening
+U1056,Shopping,9050,Tuesday,Evening
+U1051,Bill Payment,4067,Friday,Afternoon
+U1093,Transfer,5746,Monday,Night
+U1083,Transfer,4023,Thursday,Evening
+U1137,Shopping,5992,Saturday,Morning
+U1147,Deposit,7654,Tuesday,Afternoon
+U1069,Deposit,4013,Sunday,Afternoon
+U1020,Shopping,2474,Sunday,
+U1151,Shopping,1814,Friday,Morning
+U1074,Bill Payment,4977,Friday,Morning
+U1189,Bill Payment,1730,Wednesday,Night
+U1044,Withdrawal,1815,Wednesday,Evening
+U1193,Shopping,7176,Friday,Night
+U1012,Deposit,7565,Monday,Afternoon
+U1002,Transfer,4858,Friday,Afternoon
+U1084,Deposit,5470,Thursday,
+U1036,Bill Payment,2200,Monday,Morning
+U1155,Deposit,727,Tuesday,
+U1146,Withdrawal,3561,Thursday,Morning
+U1021,Withdrawal,7910,Monday,Afternoon
+U1140,Transfer,4252,Wednesday,Morning
+U1154,Bill Payment,8686,Monday,Evening
+U1003,Transfer,4181,Wednesday,Night
+U1054,Deposit,6509,Wednesday,Night
+U1054,Withdrawal,6404,Sunday,Evening
+U1121,Deposit,3338,Monday,Morning
+U1066,Shopping,7448,Saturday,
+U1180,Bill Payment,2560,Saturday,Evening
+U1054,Withdrawal,7751,Monday,Evening
+U1177,Shopping,4904,Saturday,Morning
+U1135,Deposit,7119,Tuesday,Evening
+U1061,Deposit,4711,Thursday,Evening
+U1040,Deposit,3934,Saturday,Night
+U1153,Withdrawal,4358,Wednesday,Night
+U1016,Transfer,-435,Friday,Evening
+U1074,Transfer,188,Sunday,Evening
+U1015,Transfer,2854,Tuesday,Night
+U1002,Shopping,1382,Tuesday,Night
+U1163,Shopping,8068,Saturday,Morning
+U1047,Withdrawal,-94,Wednesday,Afternoon
+U1185,Transfer,5413,Friday,Evening
+U1041,Transfer,482,Friday,Morning
+U1173,Transfer,9354,Saturday,Night
+U1193,Withdrawal,1101,Sunday,Morning
+U1096,Transfer,1878,Wednesday,Afternoon
+U1004,Deposit,3025,Tuesday,Afternoon
+U1180,Transfer,3700,Saturday,Afternoon
+U1087,Shopping,3884,Sunday,Evening
+U1062,Transfer,9993,Friday,Night
+U1196,Withdrawal,9643,Friday,Evening
+U1146,Shopping,317,Saturday,Morning
+U1193,Bill Payment,4248,Thursday,Evening
+U1118,Deposit,2804,Friday,Evening
+U1103,Deposit,4469,Thursday,Morning
+U1042,Withdrawal,-1,Monday,Evening
+U1172,Transfer,2360,Thursday,Afternoon
+U1026,Shopping,7208,Wednesday,Morning
+U1078,Withdrawal,5540,Thursday,
+U1117,Shopping,2389,Saturday,Morning
+U1101,Transfer,2397,Saturday,Evening
+U1108,Deposit,8889,Thursday,Evening
+U1057,Withdrawal,7706,Saturday,Evening
+U1061,Shopping,8312,Thursday,Afternoon
+U1034,Withdrawal,-260,Friday,Night
+U1100,Withdrawal,4705,Monday,Evening
+U1076,Deposit,7700,Sunday,Evening
+U1129,Deposit,9572,Monday,Night
+U1026,Withdrawal,9812,Saturday,Evening
+U1030,Bill Payment,5897,Saturday,Evening
+U1012,Transfer,6986,Friday,Afternoon
+U1009,Bill Payment,8686,Monday,
+U1082,Transfer,2742,Thursday,Afternoon
+U1175,Transfer,2369,Tuesday,Morning
+U1042,Deposit,5249,Friday,Afternoon
+U1075,Bill Payment,4878,Monday,
+U1117,Deposit,8260,Saturday,Evening
+U1025,Bill Payment,2442,Wednesday,
+U1056,Shopping,4268,Tuesday,Night
+U1155,Bill Payment,6975,Wednesday,Morning
+U1067,Shopping,3644,Tuesday,
+U1031,Withdrawal,7018,Sunday,Night
+U1106,Transfer,384,Sunday,
+U1063,Transfer,2737,Saturday,Morning
+U1010,Deposit,1515,Wednesday,Morning
+U1188,Deposit,7854,Tuesday,Evening
+U1094,Deposit,-459,Sunday,Afternoon
+U1033,Deposit,350,Thursday,Afternoon
+U1019,Transfer,8897,Monday,
+U1130,Transfer,7043,Tuesday,Morning
+U1188,Transfer,990,Tuesday,Night
+U1112,Transfer,-453,Sunday,Afternoon
+U1187,Deposit,1790,Wednesday,Night
+U1079,Bill Payment,3220,Tuesday,Evening
+U1003,Transfer,8704,Sunday,Evening
+U1089,Withdrawal,2789,Tuesday,Afternoon
+U1108,Withdrawal,9374,Sunday,Afternoon
+U1199,Deposit,112,Sunday,Evening
+U1042,Shopping,956,Thursday,Night
+U1132,Withdrawal,1763,Wednesday,
+U1188,Withdrawal,1225,Saturday,Night
+U1067,Transfer,4329,Friday,Night
+U1130,Deposit,2656,Tuesday,Afternoon
+U1016,Shopping,8516,Sunday,Afternoon
+U1160,Bill Payment,2247,Monday,
+U1116,Transfer,7680,Wednesday,Night
+U1123,Bill Payment,2054,Tuesday,
+U1029,Deposit,5950,Saturday,Morning
+U1120,Withdrawal,9839,Sunday,Evening
+U1005,Withdrawal,8553,Thursday,Morning
+U1193,Bill Payment,4917,Sunday,Afternoon
+U1121,Deposit,7853,Saturday,Afternoon
+U1100,Deposit,8546,Thursday,Afternoon
+U1150,Bill Payment,1561,Wednesday,Afternoon
+U1200,Shopping,4998,Monday,Evening
+U1197,Bill Payment,5490,Wednesday,Morning
+U1196,Transfer,3027,Saturday,Afternoon
+U1198,Shopping,8919,Tuesday,Evening
+U1053,Bill Payment,18,Thursday,Afternoon
+U1124,Bill Payment,7307,Wednesday,Night
+U1079,Transfer,2063,Wednesday,Morning
+U1185,Bill Payment,5226,Friday,Morning
+U1125,Transfer,9925,Saturday,Morning
+U1044,Shopping,7096,Monday,Morning
+U1097,Deposit,468,Sunday,Morning
+U1072,Withdrawal,1203,Monday,Evening
+U1109,Bill Payment,4610,Saturday,Afternoon
+U1042,Deposit,7993,Monday,Afternoon
+U1132,Transfer,995,Thursday,Morning
+U1099,Deposit,1836,Thursday,Evening
+U1095,Withdrawal,9023,Saturday,Morning
+U1040,Bill Payment,5400,Friday,Evening
+U1035,Withdrawal,4713,Friday,Evening
+U1004,Deposit,7739,Saturday,Morning
+U1001,Bill Payment,3364,Thursday,Afternoon
+U1176,Bill Payment,3834,Friday,Morning
+U1159,Deposit,4628,Friday,Morning
+U1104,Transfer,3347,Friday,Morning
+U1048,Bill Payment,6846,Thursday,Evening
+U1020,Shopping,2782,Monday,Morning
+U1021,Deposit,4183,Wednesday,Afternoon
+U1123,Deposit,5221,Tuesday,Afternoon
+U1020,Bill Payment,1676,Monday,Night
+U1108,Withdrawal,3267,Wednesday,Morning
+U1097,Shopping,4887,Saturday,Evening
+U1133,Deposit,5550,Thursday,Afternoon
+U1189,Deposit,306,Friday,Afternoon
+U1047,Withdrawal,6112,Wednesday,Night
+U1139,Deposit,4287,Thursday,Night
+U1110,Bill Payment,-170,Sunday,Morning
+U1179,Shopping,9450,Saturday,Afternoon
+U1048,Bill Payment,203,Saturday,Evening
+U1064,Deposit,3442,Friday,Evening
+U1171,Transfer,7396,Saturday,Afternoon
+U1021,Bill Payment,3371,Sunday,Afternoon
+U1080,Transfer,1264,Friday,
+U1111,Shopping,9746,Tuesday,Morning
+U1031,Bill Payment,3191,Sunday,Morning
+U1041,Bill Payment,9539,Thursday,Afternoon
+U1188,Withdrawal,300,Sunday,Afternoon
+U1117,Bill Payment,675,Tuesday,Night
+U1074,Withdrawal,3497,Friday,
+U1053,Shopping,6790,Saturday,Morning
+U1086,Withdrawal,410,Friday,Evening
+U1087,Transfer,3647,Friday,Afternoon
+U1075,Withdrawal,6976,Friday,Afternoon
+U1199,Shopping,5378,Sunday,Morning
+U1058,Shopping,4463,Wednesday,Afternoon
+U1161,Transfer,9512,Saturday,Afternoon
+U1035,Bill Payment,6258,Wednesday,Morning
+U1045,Transfer,2647,Wednesday,Morning
+U1113,Shopping,864,Friday,Evening
+U1150,Deposit,5032,Saturday,Evening
+U1180,Transfer,1343,Thursday,
+U1130,Transfer,2774,Thursday,Morning
+U1056,Withdrawal,1802,Wednesday,Morning
+U1032,Bill Payment,5368,Sunday,Afternoon
+U1119,Withdrawal,8358,Sunday,Evening
+U1099,Transfer,-495,Monday,
+U1009,Withdrawal,78,Monday,
+U1112,Bill Payment,3980,Wednesday,Morning
+U1170,Withdrawal,858,Sunday,Morning
+U1019,Transfer,1429,Saturday,Afternoon
+U1068,Shopping,1231,Friday,Evening
+U1141,Withdrawal,43,Tuesday,Evening
+U1149,Deposit,1413,Wednesday,Afternoon
+U1001,Deposit,7058,Wednesday,Morning
+U1055,Deposit,3334,Tuesday,Evening
+U1117,Transfer,6187,Monday,Evening
+U1126,Transfer,1884,Tuesday,Afternoon
+U1099,Shopping,5300,Wednesday,Night
+U1181,Transfer,8436,Tuesday,Morning
+U1041,Bill Payment,7282,Friday,Afternoon
+U1160,Deposit,9998,Sunday,Afternoon
+U1093,Deposit,8386,Saturday,Morning
+U1195,Deposit,2660,Wednesday,Morning
+U1173,Shopping,4562,Thursday,Afternoon
+U1088,Deposit,8599,Saturday,Afternoon
+U1099,Deposit,5429,Tuesday,Evening
+U1094,Bill Payment,-284,Wednesday,Night
+U1004,Shopping,6873,Sunday,Morning
+U1125,Withdrawal,7552,Saturday,Night
+U1187,Bill Payment,9216,Saturday,Morning
+U1103,Shopping,9662,Thursday,Afternoon
+U1138,Deposit,969,Monday,Evening
+U1152,Withdrawal,260,Friday,Morning
+U1176,Withdrawal,3166,Wednesday,
+U1072,Transfer,2977,Tuesday,Morning
+U1127,Deposit,7645,Thursday,Evening
+U1081,Transfer,6093,Friday,Night
+U1004,Transfer,826,Friday,Afternoon
+U1154,Transfer,7623,Tuesday,
+U1069,Deposit,6182,Sunday,
+U1058,Shopping,3326,Saturday,Afternoon
+U1148,Deposit,2799,Sunday,Evening
+U1162,Withdrawal,2499,Sunday,Afternoon
+U1024,Transfer,3885,Wednesday,Evening
+U1044,Deposit,5978,Thursday,Evening
+U1103,Shopping,5184,Friday,Morning
+U1163,Withdrawal,5982,Thursday,Morning
+U1193,Withdrawal,-421,Saturday,Morning
+U1096,Shopping,9542,Monday,Afternoon
+U1002,Deposit,2332,Thursday,Morning
+U1175,Shopping,8033,Tuesday,
+U1174,Deposit,795,Thursday,
+U1090,Deposit,3289,Thursday,Night
+U1046,Shopping,316,Tuesday,Afternoon
+U1145,Bill Payment,3489,Saturday,Afternoon
+U1114,Bill Payment,6207,Wednesday,Night
+U1043,Withdrawal,6367,Sunday,Evening
+U1120,Transfer,5572,Friday,
+U1019,Shopping,5687,Monday,Afternoon
+U1106,Transfer,7115,Wednesday,Evening
+U1011,Withdrawal,497,Thursday,Evening
+U1161,Bill Payment,9297,Thursday,Afternoon
+U1120,Transfer,6240,Thursday,Evening
+U1043,Bill Payment,-91,Tuesday,Evening
+U1155,Transfer,1170,Thursday,Morning
+U1107,Transfer,3068,Thursday,Afternoon
+U1076,Deposit,4324,Monday,Morning
+U1097,Bill Payment,3619,Saturday,Evening
+U1073,Withdrawal,4689,Wednesday,
+U1072,Transfer,2005,Friday,Afternoon
+U1015,Deposit,9543,Wednesday,Morning
+U1152,Withdrawal,4563,Thursday,Morning
+U1085,Deposit,5077,Thursday,
+U1022,Deposit,3879,Wednesday,Afternoon
+U1060,Transfer,1586,Tuesday,Morning
+U1135,Shopping,7792,Sunday,Morning
+U1134,Withdrawal,9722,Wednesday,Evening
+U1170,Withdrawal,528,Thursday,Morning
+U1056,Transfer,5670,Sunday,Morning
+U1090,Transfer,8943,Thursday,Morning
+U1086,Bill Payment,5883,Wednesday,Morning
+U1197,Withdrawal,240,Thursday,Night
+U1046,Bill Payment,9108,Wednesday,Afternoon
+U1148,Withdrawal,6150,Saturday,
+U1178,Bill Payment,5367,Friday,Night
+U1095,Deposit,1739,Sunday,Afternoon
+U1015,Bill Payment,287,Sunday,Night
+U1168,Transfer,-262,Thursday,Afternoon
+U1155,Transfer,6608,Friday,Afternoon
+U1120,Shopping,4135,Wednesday,Afternoon
+U1169,Transfer,6295,Thursday,Night
+U1106,Transfer,7488,Friday,Morning
+U1012,Shopping,1967,Saturday,
+U1076,Withdrawal,1116,Friday,Afternoon
+U1078,Bill Payment,8775,Tuesday,Afternoon
+U1100,Withdrawal,8791,Thursday,Afternoon
+U1140,Transfer,3846,Tuesday,
+U1091,Deposit,833,Tuesday,Morning
+U1022,Shopping,8414,Monday,Evening
+U1060,Bill Payment,5113,Friday,
+U1199,Transfer,4785,Thursday,
+U1009,Deposit,6895,Tuesday,Evening
+U1069,Withdrawal,5033,Wednesday,Evening
+U1044,Deposit,5196,Monday,Evening
+U1127,Bill Payment,8391,Wednesday,Night
+U1038,Bill Payment,1044,Tuesday,Night
+U1039,Bill Payment,8411,Tuesday,Evening
+U1039,Transfer,8629,Thursday,Morning
+U1014,Deposit,7563,Tuesday,Morning
+U1085,Transfer,250,Tuesday,Afternoon
+U1101,Deposit,9498,Thursday,Morning
+U1064,Shopping,5126,Friday,Afternoon
+U1162,Bill Payment,6552,Monday,Evening
+U1011,Bill Payment,1677,Tuesday,Afternoon
+U1011,Withdrawal,-144,Sunday,Evening
+U1080,Withdrawal,-249,Wednesday,
+U1118,Withdrawal,9402,Thursday,Evening
+U1022,Shopping,402,Friday,Evening
+U1103,Transfer,5903,Thursday,Evening
+U1010,Transfer,8778,Saturday,Afternoon
+U1053,Deposit,4627,Monday,Afternoon
+U1195,Shopping,5150,Sunday,Night
+U1015,Withdrawal,9249,Tuesday,Evening
+U1142,Withdrawal,833,Thursday,Evening
+U1174,Deposit,2514,Sunday,
+U1170,Bill Payment,5521,Saturday,Evening
+U1018,Withdrawal,451,Wednesday,Morning
+U1089,Transfer,2343,Wednesday,Evening
+U1169,Bill Payment,3800,Friday,Evening
+U1175,Deposit,174,Monday,
+U1128,Withdrawal,5871,Sunday,Morning
+U1040,Transfer,3616,Sunday,
+U1024,Transfer,5425,Sunday,Afternoon
+U1013,Bill Payment,5464,Tuesday,Afternoon
+U1157,Transfer,6614,Sunday,Evening
+U1033,Transfer,158,Sunday,Morning
+U1164,Deposit,8258,Wednesday,Night
+U1116,Bill Payment,2126,Friday,Evening
+U1121,Bill Payment,9646,Sunday,Morning
+U1049,Bill Payment,-238,Monday,Evening
+U1146,Shopping,5243,Thursday,Morning
+U1046,Withdrawal,6901,Thursday,Afternoon
+U1104,Deposit,4959,Sunday,Evening
+U1136,Withdrawal,275,Tuesday,
+U1034,Deposit,6261,Sunday,Afternoon
+U1105,Bill Payment,9172,Thursday,Morning
+U1106,Shopping,2734,Friday,Morning
+U1071,Withdrawal,8760,Sunday,Morning
+U1126,Bill Payment,9824,Friday,Evening
+U1052,Deposit,5310,Saturday,Night
+U1176,Deposit,9656,Wednesday,Afternoon
+U1198,Transfer,4367,Wednesday,Afternoon
+U1122,Withdrawal,2872,Wednesday,
+U1185,Withdrawal,7295,Tuesday,Night
+U1103,Withdrawal,8355,Saturday,Afternoon
+U1020,Withdrawal,4100,Sunday,Morning
+U1182,Shopping,725,Sunday,
+U1110,Withdrawal,8444,Saturday,Afternoon
+U1074,Transfer,5408,Wednesday,
+U1054,Transfer,5867,Friday,
+U1082,Deposit,2049,Saturday,Afternoon
+U1158,Deposit,-307,Tuesday,
+U1169,Shopping,5333,Friday,Evening
+U1098,Shopping,-18,Monday,Morning
+U1045,Bill Payment,2823,Wednesday,Evening
+U1190,Bill Payment,5796,Tuesday,Morning
+U1103,Withdrawal,983,Wednesday,Night
+U1183,Bill Payment,-475,Thursday,Afternoon
+U1096,Deposit,3785,Saturday,Afternoon
+U1061,Bill Payment,5888,Wednesday,Morning
+U1171,Transfer,6877,Thursday,Morning
+U1009,Transfer,2381,Tuesday,Afternoon
+U1056,Transfer,6994,Tuesday,Afternoon
+U1021,Deposit,6606,Friday,Evening
+U1020,Deposit,2976,Tuesday,Night
+U1002,Deposit,3770,Thursday,Morning
+U1104,Shopping,5719,Saturday,Morning
+U1089,Deposit,5676,Monday,Evening
+U1200,Withdrawal,9204,Sunday,Night
+U1077,Bill Payment,1188,Thursday,Afternoon
+U1154,Shopping,4041,Saturday,Night
+U1197,Bill Payment,5011,Tuesday,Morning
+U1108,Transfer,9077,Saturday,
+U1054,Shopping,9213,Sunday,Morning
+U1192,Withdrawal,3995,Thursday,Morning
+U1074,Bill Payment,922,Saturday,Evening
+U1090,Deposit,8892,Wednesday,Afternoon
+U1052,Transfer,1911,Thursday,Evening
+U1032,Transfer,6811,Tuesday,Morning
+U1136,Deposit,9274,Friday,Night
+U1170,Withdrawal,7398,Wednesday,Evening
+U1015,Transfer,1838,Monday,Afternoon
+U1143,Shopping,7356,Thursday,Evening
+U1138,Deposit,6830,Sunday,Morning
+U1160,Deposit,8054,Sunday,Morning
+U1033,Withdrawal,3675,Sunday,Morning
+U1163,Transfer,4709,Saturday,Morning
+U1100,Withdrawal,92,Tuesday,Morning
+U1011,Transfer,8964,Saturday,Evening
+U1116,Withdrawal,7469,Saturday,
+U1194,Deposit,6379,Monday,
+U1035,Deposit,177,Monday,Evening
+U1120,Transfer,5627,Sunday,Evening
+U1160,Withdrawal,2659,Friday,Night
+U1045,Shopping,8655,Monday,Afternoon
+U1175,Bill Payment,2971,Tuesday,Evening
+U1016,Bill Payment,7723,Saturday,Afternoon
+U1200,Transfer,2481,Monday,Evening
+U1078,Transfer,4673,Monday,
+U1105,Bill Payment,665,Saturday,Afternoon
+U1142,Deposit,2486,Friday,Evening
+U1023,Transfer,4788,Saturday,Morning
+U1005,Deposit,991,Saturday,
+U1154,Withdrawal,7887,Thursday,Afternoon
+U1150,Deposit,1586,Friday,Morning
+U1004,Deposit,9513,Thursday,Evening
+U1142,Bill Payment,2380,Tuesday,Morning
+U1069,Transfer,704,Monday,Evening
+U1164,Deposit,1577,Tuesday,Night
+U1166,Withdrawal,7855,Tuesday,Afternoon
+U1106,Bill Payment,7853,Friday,Evening
+U1049,Deposit,3597,Wednesday,Evening
+U1165,Withdrawal,1911,Sunday,Afternoon
+U1047,Bill Payment,5369,Saturday,Evening
+U1050,Transfer,1034,Friday,Afternoon
+U1038,Withdrawal,6064,Saturday,Morning
+U1071,Shopping,201,Tuesday,Morning
+U1011,Transfer,4963,Wednesday,Evening
+U1039,Deposit,8269,Thursday,Afternoon
+U1197,Withdrawal,9699,Wednesday,Morning
+U1048,Withdrawal,9566,Monday,Evening
+U1145,Deposit,4655,Sunday,Evening
+U1156,Withdrawal,4752,Tuesday,Night
+U1137,Bill Payment,8740,Saturday,Morning
+U1050,Withdrawal,-18,Thursday,Afternoon
+U1155,Transfer,4307,Monday,Morning
+U1155,Bill Payment,3678,Tuesday,Evening
+U1138,Deposit,2204,Wednesday,Morning
+U1004,Bill Payment,5475,Tuesday,Morning
+U1008,Deposit,8778,Saturday,Afternoon
+U1130,Shopping,186,Tuesday,Night
+U1084,Bill Payment,9281,Saturday,Morning
+U1128,Transfer,7346,Wednesday,Morning
+U1086,Bill Payment,5491,Monday,Afternoon
+U1104,Deposit,6915,Saturday,Evening
+U1064,Withdrawal,9133,Friday,
+U1072,Shopping,359,Wednesday,Morning
+U1173,Withdrawal,-384,Thursday,Night
+U1150,Bill Payment,9471,Saturday,Night
+U1015,Withdrawal,1624,Thursday,Morning
+U1104,Shopping,5608,Thursday,Night
+U1015,Shopping,5774,Wednesday,Afternoon
+U1135,Deposit,338,Friday,Afternoon
+U1131,Bill Payment,2917,Thursday,Morning
+U1172,Transfer,1460,Monday,Morning
+U1020,Deposit,-487,Sunday,Night
+U1039,Deposit,7736,Monday,Afternoon
+U1155,Deposit,9406,Thursday,Night
+U1196,Bill Payment,4260,Saturday,Evening
+U1172,Shopping,7030,Saturday,Night
+U1058,Withdrawal,3767,Wednesday,Afternoon
+U1178,Deposit,5862,Tuesday,Afternoon
+U1100,Deposit,8406,Saturday,
+U1183,Bill Payment,3325,Sunday,Afternoon
+U1101,Deposit,9678,Monday,Afternoon
+U1166,Transfer,103,Wednesday,Evening
+U1082,Bill Payment,2850,Friday,Afternoon
+U1030,Transfer,7824,Saturday,Morning
+U1123,Withdrawal,8433,Wednesday,Afternoon
+U1126,Deposit,8398,Wednesday,Evening
+U1092,Bill Payment,7470,Thursday,Morning
+U1145,Deposit,39,Monday,Evening
+U1175,Deposit,6686,Thursday,Afternoon
+U1059,Transfer,1561,Wednesday,Night
+U1030,Withdrawal,6416,Friday,Morning
+U1042,Bill Payment,9565,Sunday,Night
+U1074,Transfer,6620,Tuesday,Morning
+U1016,Withdrawal,7671,Sunday,Night
+U1194,Bill Payment,240,Tuesday,Night
+U1182,Withdrawal,4284,Sunday,Morning
+U1044,Bill Payment,7951,Monday,Night
+U1009,Shopping,4573,Wednesday,Night
+U1198,Shopping,5556,Monday,Morning
+U1078,Transfer,8909,Wednesday,Evening
+U1043,Bill Payment,3615,Friday,Afternoon
+U1018,Bill Payment,3273,Tuesday,Night
+U1079,Transfer,8560,Sunday,Night
+U1167,Transfer,4322,Sunday,
+U1090,Transfer,5319,Wednesday,Morning
+U1167,Shopping,8955,Tuesday,Afternoon
+U1156,Transfer,298,Friday,Evening
+U1098,Bill Payment,1512,Thursday,Evening
+U1116,Transfer,8722,Friday,Evening
+U1014,Bill Payment,9250,Saturday,Evening
+U1099,Transfer,899,Wednesday,Morning
+U1079,Bill Payment,8583,Monday,
+U1139,Bill Payment,8774,Tuesday,Evening
+U1135,Shopping,3432,Sunday,Evening
+U1175,Deposit,992,Tuesday,Afternoon
+U1139,Bill Payment,2420,Monday,Evening
+U1011,Shopping,777,Thursday,Night
+U1150,Bill Payment,8364,Wednesday,Morning
+U1068,Deposit,8620,Friday,Evening
+U1186,Transfer,3998,Thursday,Afternoon
+U1104,Transfer,1485,Tuesday,
+U1061,Withdrawal,9701,Tuesday,Afternoon
+U1034,Bill Payment,964,Sunday,Evening
+U1103,Shopping,1488,Tuesday,Morning
+U1189,Deposit,5790,Friday,Afternoon
+U1135,Shopping,7049,Saturday,Evening
+U1181,Transfer,1609,Wednesday,Evening
+U1122,Shopping,8812,Thursday,Morning
+U1155,Withdrawal,9725,Tuesday,Evening
+U1005,Bill Payment,4413,Friday,
+U1194,Bill Payment,5970,Tuesday,Afternoon
+U1186,Shopping,9461,Friday,Morning
+U1021,Bill Payment,498,Thursday,Afternoon
+U1132,Withdrawal,7019,Saturday,Evening
+U1133,Withdrawal,-359,Saturday,Afternoon
+U1077,Bill Payment,6897,Tuesday,
+U1026,Bill Payment,7813,Wednesday,Night
+U1001,Transfer,-340,Wednesday,Afternoon
+U1090,Transfer,1349,Saturday,Night
+U1102,Bill Payment,8295,Friday,Night
+U1116,Transfer,1913,Saturday,Morning
+U1143,Withdrawal,7673,Wednesday,Afternoon
+U1063,Bill Payment,3910,Monday,
+U1163,Transfer,8202,Thursday,Evening
+U1077,Transfer,4368,Sunday,Evening
+U1200,Deposit,5519,Tuesday,Morning
+U1196,Transfer,6712,Friday,Evening
+U1140,Shopping,5118,Tuesday,Evening
+U1059,Withdrawal,4812,Tuesday,Afternoon
+U1020,Transfer,5510,Sunday,Evening
+U1154,Bill Payment,274,Monday,Morning
+U1110,Shopping,8698,Friday,Morning
+U1070,Deposit,3057,Thursday,
+U1151,Shopping,385,Saturday,Night
+U1022,Bill Payment,7430,Sunday,Afternoon
+U1101,Deposit,-56,Thursday,
+U1144,Withdrawal,736,Monday,
+U1134,Shopping,5443,Friday,Afternoon
+U1097,Shopping,6106,Tuesday,Morning
+U1198,Bill Payment,6296,Monday,Evening
+U1104,Deposit,5331,Sunday,Evening
+U1093,Bill Payment,4891,Friday,Night
+U1009,Withdrawal,9643,Wednesday,Afternoon
+U1028,Transfer,9293,Friday,Afternoon
+U1082,Deposit,5505,Sunday,Morning
+U1023,Deposit,4270,Friday,Evening
+U1195,Withdrawal,7190,Thursday,
+U1104,Withdrawal,-316,Wednesday,Evening
+U1153,Deposit,5537,Saturday,Morning
+U1189,Withdrawal,3053,Thursday,
+U1079,Deposit,8938,Monday,Night
+U1100,Deposit,3756,Tuesday,
+U1126,Deposit,1384,Tuesday,Morning
+U1115,Withdrawal,9288,Wednesday,Evening
+U1147,Withdrawal,9644,Thursday,Afternoon
+U1114,Transfer,9482,Monday,Morning
+U1104,Withdrawal,1268,Wednesday,
+U1143,Deposit,5517,Thursday,Evening
+U1002,Withdrawal,6588,Sunday,Afternoon
+U1057,Withdrawal,3434,Wednesday,
+U1040,Withdrawal,7458,Monday,Night
+U1003,Shopping,9845,Tuesday,Night
+U1104,Withdrawal,1835,Thursday,Evening
+U1157,Deposit,4264,Tuesday,Morning
+U1139,Shopping,1864,Sunday,Evening
+U1152,Transfer,3277,Monday,Morning
+U1046,Transfer,2206,Tuesday,Morning
+U1048,Shopping,9211,Saturday,Morning
+U1155,Transfer,4377,Thursday,Morning
+U1110,Bill Payment,8628,Friday,Night
+U1130,Transfer,2891,Wednesday,Morning
+U1092,Shopping,1329,Monday,Evening
+U1182,Shopping,9080,Saturday,Afternoon
+U1091,Shopping,8036,Wednesday,Afternoon
+U1163,Deposit,7549,Wednesday,Evening
+U1109,Withdrawal,4830,Friday,Morning
+U1167,Transfer,4518,Sunday,Evening
+U1163,Shopping,8383,Friday,Morning
+U1076,Deposit,6222,Tuesday,
+U1171,Withdrawal,8320,Wednesday,
+U1126,Shopping,6137,Sunday,Morning
+U1041,Transfer,7969,Wednesday,Evening
+U1054,Shopping,1703,Friday,Evening
+U1059,Bill Payment,6708,Thursday,Morning
+U1035,Shopping,8818,Saturday,Evening
+U1139,Shopping,-338,Wednesday,Evening
+U1081,Deposit,7193,Sunday,Morning
+U1117,Withdrawal,8280,Tuesday,Morning
+U1123,Shopping,9920,Wednesday,Morning
+U1068,Bill Payment,5292,Sunday,Morning
+U1112,Deposit,9338,Tuesday,
+U1167,Bill Payment,4072,Wednesday,
+U1140,Shopping,6325,Sunday,Night
+U1099,Deposit,4505,Wednesday,Afternoon
+U1020,Withdrawal,9189,Monday,Evening
+U1029,Withdrawal,5524,Friday,Morning
+U1023,Shopping,7512,Monday,Evening
+U1127,Deposit,5296,Tuesday,Night
+U1123,Deposit,7943,Friday,Evening
+U1076,Bill Payment,2150,Friday,Morning
+U1129,Transfer,9627,Tuesday,Afternoon
+U1195,Bill Payment,9689,Sunday,Morning
+U1131,Shopping,1107,Saturday,Morning
+U1105,Transfer,7134,Wednesday,Night
+U1118,Transfer,6519,Tuesday,Morning
+U1194,Bill Payment,3927,Sunday,Night
+U1150,Shopping,9325,Wednesday,Afternoon
+U1095,Bill Payment,1984,Saturday,Morning
+U1085,Bill Payment,9213,Friday,Afternoon
+U1154,Withdrawal,6016,Friday,Afternoon
+U1117,Transfer,4509,Tuesday,Evening
+U1122,Shopping,1892,Wednesday,Night
+U1130,Withdrawal,7674,Thursday,Morning
+U1078,Deposit,4892,Thursday,Night
+U1195,Withdrawal,5891,Tuesday,Morning
+U1026,Shopping,4773,Tuesday,Evening
+U1024,Shopping,385,Thursday,Evening
+U1105,Bill Payment,-336,Wednesday,Evening
+U1120,Transfer,6108,Saturday,Afternoon
+U1102,Deposit,4735,Wednesday,Night
+U1100,Shopping,1907,Wednesday,Afternoon
+U1020,Shopping,1695,Friday,Morning
+U1086,Deposit,7060,Saturday,Evening
+U1153,Transfer,1508,Sunday,Morning
+U1164,Deposit,686,Monday,Morning
+U1093,Transfer,176,Tuesday,Evening
+U1161,Bill Payment,2550,Tuesday,Afternoon
+U1059,Withdrawal,1420,Sunday,Afternoon
+U1175,Transfer,1768,Thursday,Morning
+U1195,Bill Payment,8114,Sunday,Afternoon
+U1167,Shopping,5848,Wednesday,Night
+U1091,Withdrawal,2393,Wednesday,Night
+U1127,Shopping,8036,Sunday,Night
+U1184,Bill Payment,1567,Saturday,Morning
+U1180,Withdrawal,2320,Thursday,Evening
+U1076,Shopping,3770,Wednesday,Afternoon
+U1052,Transfer,8270,Thursday,Afternoon
+U1044,Shopping,7153,Tuesday,Night
+U1068,Withdrawal,8420,Friday,Morning
+U1022,Bill Payment,6777,Sunday,Night
+U1156,Transfer,8293,Saturday,Evening
+U1195,Shopping,6809,Thursday,Night
+U1083,Shopping,688,Tuesday,Afternoon
+U1194,Transfer,4520,Saturday,Afternoon
+U1152,Bill Payment,412,Sunday,Morning
+U1108,Transfer,6404,Friday,Morning
+U1061,Deposit,4254,Sunday,Morning
+U1132,Bill Payment,4996,Wednesday,Evening
+U1108,Withdrawal,7651,Friday,Evening
+U1165,Deposit,8629,Wednesday,
+U1133,Transfer,4124,Monday,Morning
+U1071,Bill Payment,8735,Thursday,Evening
+U1042,Transfer,5302,Sunday,Morning
+U1033,Shopping,4569,Friday,Afternoon
+U1193,Shopping,7660,Tuesday,Night
+U1037,Bill Payment,2136,Tuesday,Morning
+U1102,Deposit,5773,Thursday,Morning
+U1105,Shopping,9305,Saturday,Night
+U1136,Deposit,5291,Saturday,Evening
+U1011,Bill Payment,6166,Wednesday,Afternoon
+U1044,Deposit,7910,Friday,Afternoon
+U1160,Transfer,2795,Sunday,Morning
+U1196,Deposit,212,Tuesday,Afternoon
+U1011,Deposit,7798,Thursday,
+U1195,Shopping,824,Friday,Afternoon
+U1001,Transfer,2664,Tuesday,Afternoon
+U1192,Shopping,5165,Thursday,Morning
+U1183,Transfer,9146,Friday,Morning
+U1157,Transfer,3532,Monday,Morning
+U1172,Transfer,8745,Tuesday,Evening
+U1084,Transfer,8466,Monday,
+U1008,Transfer,5977,Thursday,Night
+U1110,Bill Payment,9231,Saturday,Morning
+U1091,Shopping,9874,Friday,Morning
+U1055,Deposit,3041,Friday,Afternoon
+U1134,Withdrawal,5682,Sunday,Morning
+U1070,Bill Payment,155,Wednesday,Evening
+U1146,Transfer,9141,Tuesday,Night
+U1199,Bill Payment,-298,Sunday,Night
+U1111,Transfer,3300,Sunday,Afternoon
+U1139,Withdrawal,775,Thursday,Afternoon
+U1124,Withdrawal,1317,Sunday,Afternoon
+U1111,Deposit,4483,Tuesday,
+U1074,Withdrawal,8335,Monday,Morning
+U1097,Deposit,-245,Monday,Afternoon
+U1139,Deposit,5348,Wednesday,Evening
+U1030,Bill Payment,6712,Monday,Evening
+U1115,Deposit,9234,Sunday,Afternoon
+U1197,Deposit,3487,Friday,
+U1120,Deposit,1901,Friday,Evening
+U1014,Deposit,-233,Friday,Evening
+U1119,Deposit,4899,Monday,Morning
+U1046,Withdrawal,3972,Saturday,
+U1032,Shopping,5506,Friday,Evening
+U1091,Transfer,5918,Saturday,
+U1109,Withdrawal,2956,Thursday,Afternoon
+U1145,Deposit,8658,Tuesday,Afternoon
+U1157,Transfer,6152,Saturday,Morning
+U1166,Deposit,9114,Thursday,Afternoon
